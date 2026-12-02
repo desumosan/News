@@ -1,85 +1,61 @@
 {
-  "updated_at": "2026-12-01T10:30:56.729783+00:00",
+  "updated_at": "2026-12-02T17:20:01.201790+00:00",
   "articles": [
     {
-      "title": "自民作業チーム 消費税減税の財源“基金残高は原則国庫返納”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
-      "published": "Tue, 01 Dec 2026 19:09:54 +0900",
+      "title": "日経平均5日続伸、一時1400円高も失速 「投資の神様」バフェット氏死去 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TYVhMcDUxS3p5WVc4YVNDTXBGbURlOGhjWEFmU1M2Ti1uUFQ0RGRFSTVxMFFRMFFmSEdQZDk4bGFFNXdwZWZ3VjlDaGVHQmNQeW1MYQ?oc=5",
+      "published": "Wed, 02 Dec 2026 07:43:40 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "為替・金利"
+    },
+    {
+      "title": "今年の一皿は「背徳グルメ」 物価高・節約志向の反動が背景か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+      "published": "Wed, 02 Dec 2026 19:38:00 +0900",
       "source": "NHK 経済",
-      "score": 15,
+      "score": 10,
+      "category": "物価・家計"
+    },
+    {
+      "title": "自民税制調査会 東京と地方の税収格差是正 詰めの検討へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85311",
+      "published": "Wed, 02 Dec 2026 20:54:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
       "category": "政策・財政"
     },
     {
-      "title": "東証大引け 日経平均、6万円台を回復 AI半導体に買い - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUjNIM2RILTRDZURyREg2TWh5cmdGQXZnS0hja25DUHJkMl85NkR2eXNtT1QyN1R4RkFRZm9JcUhaVU1UT2N0X2hpel92NkwyMDFCLWVBcndtQXlLWld6YUQtRlZ2QXo0WU83Yg?oc=5",
-      "published": "Mon, 30 Nov 2026 07:06:10 GMT",
+      "title": "AI企業の信用の値段 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBQVJsN0tiUjRaNGhCU0xoRGUtMmhvU1k1YkstWjg4LXJuYkNkNGg0bS1NTHIxWmZIaTBJZFd6cXVfVGhMVGdvM3NaUldoOE84WFRLNWs5SUZnMWYyZDVaWDdLZkFVTEVYeThxZA?oc=5",
+      "published": "Wed, 02 Dec 2026 17:00:00 GMT",
       "source": "Google News 日本経済",
-      "score": 15,
-      "category": "企業・産業"
-    },
-    {
-      "title": "マンガ「イチからわかる半導体」 空前のAIブーム、復権目指す日本 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XalhnOUpGemhaVk5Ud09OTGhiVm1ROVFsRWtRQWdQV0UtUldFRE9ubGJiSUJVQXJaS2ZPMmR2V2phZHVacG5wbHZYWTVqT004OGdicXNGa3RXRHFfakpLUGYwY2xZOFR1bjNmYw?oc=5",
-      "published": "Mon, 30 Nov 2026 20:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 9,
-      "category": "企業・産業"
-    },
-    {
-      "title": "日本 UAE 原油の備蓄可能量3倍で合意",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83474",
-      "published": "Mon, 30 Nov 2026 22:50:05 +0900",
-      "source": "NHK 経済",
       "score": 8,
-      "category": "経済ニュース"
+      "category": "企業・産業"
     },
     {
-      "title": "株価 小幅な値動き",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84265",
-      "published": "Tue, 01 Dec 2026 13:16:00 +0900",
+      "title": "政府 データセンター誘致に積極関与の方針を正式表明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85254",
+      "published": "Wed, 02 Dec 2026 18:42:15 +0900",
       "source": "NHK 経済",
       "score": 7,
+      "category": "政策・財政"
+    },
+    {
+      "title": "連合 春闘賃上げ方針決定に「賃上げ疲れ」企業も どう打開？",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85307",
+      "published": "Wed, 02 Dec 2026 22:01:51 +0900",
+      "source": "NHK 経済",
+      "score": 6,
+      "category": "企業・産業"
+    },
+    {
+      "title": "日経平均、続伸で始まる 米ハイテク株高で - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQVRWSnZfdTgzcGRnT2Y0VHNpeEVSNnEwbHVIWDEzUEpOWV9HNjFyNUpkeXNfU1RFS1lmZ1lxdFZtcGR3a0tCRGZMd1E3NFRVNkE2VlRFaUdTTXZCc3hGRUpyUzRmUG44MnllNQ?oc=5",
+      "published": "Wed, 02 Dec 2026 00:08:28 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
       "category": "経済ニュース"
-    },
-    {
-      "title": "日産メキシコ工場争奪戦、再び敗れた中国BYD ベトナム企業に軍配 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DRXRIZ3hzaFR0NUkxZFhManZkYVAtVTdJMmxvYmMtcUlNUG5rSU9YSkpobHgxSXZEU1FvdzdpZmctV0FCU2trY2V6MnlqTEwxc0x1QVdMamxIenQzU2lIUm5NejZTZm9uNUtESw?oc=5",
-      "published": "Mon, 30 Nov 2026 21:11:24 GMT",
-      "source": "Google News 日本経済",
-      "score": 7,
-      "category": "企業・産業"
-    },
-    {
-      "title": "7月～9月 国内企業の経常利益 前年同期比12％増",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84266",
-      "published": "Tue, 01 Dec 2026 13:26:45 +0900",
-      "source": "NHK 経済",
-      "score": 6,
-      "category": "企業・産業"
-    },
-    {
-      "title": "アンソロピックのCEO 次世代AIの開発ペース遅らせる考え",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84117",
-      "published": "Tue, 01 Dec 2026 10:56:00 +0900",
-      "source": "NHK 経済",
-      "score": 6,
-      "category": "企業・産業"
-    },
-    {
-      "title": "障害者雇用率、手帳ない難病患者も算定対象に リウマチなど376疾病 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uS1gxenNuYWlQTWsyZTEyTjhOQ2RuLWZGWGFtUERkYTNZSjYxTHVWRXBzOUk0TkJWVWkyVHU2cHBYRjB5aDFHYWlLWVpPbWYtazVqYm81NVdEU2VHRWRzNHN6elhiRkQwb2lZag?oc=5",
-      "published": "Mon, 30 Nov 2026 05:29:05 GMT",
-      "source": "Google News 日本経済",
-      "score": 6,
-      "category": "景気・雇用"
-    },
-    {
-      "title": "クアルコム、日本でロボット開発拠点始動 フィジカルAI支援 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xMUdBaHJfNVZlQW9sVVpoZGlkQ1pXeFhkUDJUT2dJS1pBVHBfdk5lb0ptTmlEaS0xZHBlZHdfR1loam9IaGFDMFNrS3lNNTVJNUVUd1BMQzlGQWRvQW5VVDI3Rnlpc25nTVFJUA?oc=5",
-      "published": "Tue, 01 Dec 2026 09:47:44 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
     },
     {
       "title": "日本経済新聞ID漏洩の71件に訪問履歴 AIマーケティング基盤は会員が入力していない情報まで預かる - Yahoo!ニュース",
@@ -90,73 +66,97 @@
       "category": "企業・産業"
     },
     {
-      "title": "ぐるなび、Google検索「AIモード」でも予約可能に - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qU1ZYSkI3MzJhQ0ZKZGFYX0FYTkVZQldkU1hHX1Vqc2sxMnduMXBtSG5RT2x1TURVRURaajZVMHhyMmJEUVFGaXZ0UWJ3alZrS09nZlZ4OURWNm9uMzFOeWxQV0F1MVExa2tMdg?oc=5",
-      "published": "Tue, 01 Dec 2026 07:00:43 GMT",
+      "title": "「股神」バフェット氏、中国でも悼む声 出資のBYD株は約50倍に - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IR3JlQ1pxRmQ4MkUzWEl6cGVTdG1XVUgzdzdFYkJwQ3lEbzlFLUJKNU9jQ0g1blMxamM5bEJVZGd0c2NpajlheHQzcGxTTXBUaHp4cWhsRDBlQXc1Tkx3MnRMbklVdlFtMEdXQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 06:11:40 GMT",
       "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
+      "score": 3,
+      "category": "経済ニュース"
     },
     {
-      "title": "企業・家計の温度差～日本経済2026年10・11月 - 住友商事グローバルリサーチ",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qc25EVkZZa3oyLU9yQV8yVkxDUHFKbWpBekxhS0MwbjdJeVh6bjk3QTJsdVFiR2hzWjZwQUptMzE0TzExYU9RaGdHdFgxR1A3Q1JROTcyaENwdHk0d1Fzdg?oc=5",
-      "published": "Tue, 01 Dec 2026 02:20:09 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
-    },
-    {
-      "title": "名古屋銀行、外国人材求める中小企業に向けセミナー - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZldSTEtFNDU5SEh0OFlKVW5Temp6RzJnNkFyaXpFWlRMd0tLMWxKekxGdUh3Zk90NXpBYjg0MmpQWTlCOE83WHNULWhJU3ZLTEJFVXFyZ2kwdC1jeU5NNkJKbFRCc2stOUxSag?oc=5",
-      "published": "Tue, 01 Dec 2026 08:20:50 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
-    },
-    {
-      "title": "円相場 小幅な値動き",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84590",
-      "published": "Tue, 01 Dec 2026 18:18:54 +0900",
+      "title": "物流拠点でのトラック積み込み 人型ロボット活用の実証実験",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85367",
+      "published": "Thu, 03 Dec 2026 00:26:44 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "片山金融相 プルデンシャル生命の業務改善計画「内容を精査」",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84319",
-      "published": "Tue, 01 Dec 2026 14:43:00 +0900",
+      "title": "テレ東 外部サービス 不正アクセスで最大62万件余漏えい可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85339",
+      "published": "Wed, 02 Dec 2026 23:15:31 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "フラット35 3.85%で2か月ぶりに過去最高を更新",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84310",
-      "published": "Tue, 01 Dec 2026 14:34:00 +0900",
+      "title": "京都銀行で顧客情報漏えい 本人確認書類の画像データも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85294",
+      "published": "Wed, 02 Dec 2026 20:23:20 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "日産 メキシコの合弁工場をベトナムEVメーカーに売却へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84308",
-      "published": "Tue, 01 Dec 2026 13:58:00 +0900",
+      "title": "ツムラ 医療関係者向けサイトの利用者IDなど漏えいのおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85180",
+      "published": "Wed, 02 Dec 2026 20:21:52 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "【きょうのおはBiz 12月1日(火)】定期航空便で赤潮探知",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84108",
-      "published": "Tue, 01 Dec 2026 12:37:36 +0900",
+      "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+      "published": "Wed, 02 Dec 2026 18:28:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "10月の有効求人倍率1.19倍 前月と同水準",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84009",
-      "published": "Tue, 01 Dec 2026 08:31:00 +0900",
+      "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+      "published": "Wed, 02 Dec 2026 18:20:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+      "published": "Wed, 02 Dec 2026 18:09:28 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85157",
+      "published": "Wed, 02 Dec 2026 18:01:20 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "クロマグロ 日本の「大型魚は漁獲枠25%増」案 最終的に採択",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84957",
+      "published": "Wed, 02 Dec 2026 14:24:43 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84952",
+      "published": "Wed, 02 Dec 2026 13:43:06 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "【きょうのおはBiz12月2日(水)】サイバーセキュリティー最前線",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84789",
+      "published": "Wed, 02 Dec 2026 12:31:24 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,28 +164,28 @@
   ],
   "top_articles": [
     {
-      "title": "自民作業チーム 消費税減税の財源“基金残高は原則国庫返納”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
-      "published": "Tue, 01 Dec 2026 19:09:54 +0900",
+      "title": "日経平均5日続伸、一時1400円高も失速 「投資の神様」バフェット氏死去 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TYVhMcDUxS3p5WVc4YVNDTXBGbURlOGhjWEFmU1M2Ti1uUFQ0RGRFSTVxMFFRMFFmSEdQZDk4bGFFNXdwZWZ3VjlDaGVHQmNQeW1MYQ?oc=5",
+      "published": "Wed, 02 Dec 2026 07:43:40 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "為替・金利"
+    },
+    {
+      "title": "今年の一皿は「背徳グルメ」 物価高・節約志向の反動が背景か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+      "published": "Wed, 02 Dec 2026 19:38:00 +0900",
       "source": "NHK 経済",
-      "score": 15,
+      "score": 10,
+      "category": "物価・家計"
+    },
+    {
+      "title": "自民税制調査会 東京と地方の税収格差是正 詰めの検討へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85311",
+      "published": "Wed, 02 Dec 2026 20:54:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
       "category": "政策・財政"
-    },
-    {
-      "title": "東証大引け 日経平均、6万円台を回復 AI半導体に買い - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUjNIM2RILTRDZURyREg2TWh5cmdGQXZnS0hja25DUHJkMl85NkR2eXNtT1QyN1R4RkFRZm9JcUhaVU1UT2N0X2hpel92NkwyMDFCLWVBcndtQXlLWld6YUQtRlZ2QXo0WU83Yg?oc=5",
-      "published": "Mon, 30 Nov 2026 07:06:10 GMT",
-      "source": "Google News 日本経済",
-      "score": 15,
-      "category": "企業・産業"
-    },
-    {
-      "title": "マンガ「イチからわかる半導体」 空前のAIブーム、復権目指す日本 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XalhnOUpGemhaVk5Ud09OTGhiVm1ROVFsRWtRQWdQV0UtUldFRE9ubGJiSUJVQXJaS2ZPMmR2V2phZHVacG5wbHZYWTVqT004OGdicXNGa3RXRHFfakpLUGYwY2xZOFR1bjNmYw?oc=5",
-      "published": "Mon, 30 Nov 2026 20:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 9,
-      "category": "企業・産業"
     }
   ]
 }
