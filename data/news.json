@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:28:22.002507+00:00",
+  "updated_at": "2026-12-06T03:05:35.008663+00:00",
   "articles": [
-    {
-      "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-      "published": "Fri, 04 Dec 2026 02:55:47 GMT",
-      "source": "Google News 日本経済",
-      "score": 23,
-      "category": "為替・金利"
-    },
     {
       "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
       "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
@@ -18,28 +10,28 @@
       "category": "為替・金利"
     },
     {
+      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
+    },
+    {
+      "title": "政府「エッセンシャルサービス」AI導入加速へ 中小企業支援も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+      "published": "Sat, 05 Dec 2026 16:55:00 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "企業・産業"
+    },
+    {
       "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
       "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
       "published": "Sat, 05 Dec 2026 05:01:00 +0900",
       "source": "NHK 経済",
       "score": 15,
       "category": "政策・財政"
-    },
-    {
-      "title": "日経平均は荒い値動き、為替介入の警戒根強く - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZnhTWG8xaUViSkc0WXB0UjJHczNETzdqNWlWMnFDSjJ6MmtyTDhKZlpZcmE0S2RocGd3SmNtZ2Q2blVkeEs5dnVaclNwaExCLTdXWmlYa0hhVDYyb1NHdERWVmRCeHliZVY2UQ?oc=5",
-      "published": "Fri, 04 Dec 2026 19:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "為替・金利"
-    },
-    {
-      "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
-      "published": "Sat, 05 Dec 2026 11:52:00 +0900",
-      "source": "NHK 経済",
-      "score": 11,
-      "category": "企業・産業"
     },
     {
       "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
@@ -58,12 +50,12 @@
       "category": "経済ニュース"
     },
     {
-      "title": "自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86447",
-      "published": "Fri, 04 Dec 2026 18:34:54 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "title": "企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EWms0czd3UzJ4R0dvTmQ3T0M5d3dyN0xHYXZLMjNkQ1prWHBhQUpvM184RXgtWlV1dHd0aVdIUXMyMU5MU1FiZi1TUjYxYm1WeXpseHoza01JWnJLRERiVnYtRHFJRFRKTXRINQ?oc=5",
+      "published": "Sat, 05 Dec 2026 07:22:32 GMT",
+      "source": "Google News 日本経済",
+      "score": 9,
+      "category": "企業・産業"
     },
     {
       "title": "日本経済新聞が漏洩通知の遅れに回答 AIに会員の判断を任せた企業は本人への連絡が最後になる（尾藤克之） - エキスパート - Yahoo!ニュース",
@@ -74,20 +66,12 @@
       "category": "企業・産業"
     },
     {
-      "title": "2026～2027年度日本経済見通し（2026年11月）（2026年7-9月期GDP1次速報後改定） - 第一ライフ資産運用経済研究所",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWG5sMWFKd2dOMFJUbVFCMzVOVzE2OWtVVEJBaERlQkZEdndwcEdEeFVpVnlpM2hzVmVZbTFjd1prNW9kVVF6Q2VVZ3Z0VjVKRDhwbG5yeHRheEE?oc=5",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 8,
-      "category": "景気・雇用"
-    },
-    {
-      "title": "政府備蓄米10万トン追加買い戻し了承 100万トン再来年に回復へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86373",
-      "published": "Fri, 04 Dec 2026 18:23:27 +0900",
+      "title": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86785",
+      "published": "Sat, 05 Dec 2026 20:00:00 +0900",
       "source": "NHK 経済",
       "score": 7,
-      "category": "政策・財政"
+      "category": "企業・産業"
     },
     {
       "title": "LINEヤフー 利用者に無断で個人情報を外部企業へ送信",
@@ -106,12 +90,68 @@
       "category": "企業・産業"
     },
     {
-      "title": "OpenAI、売り上げ成長鈍化 社内目標下回ると米報道 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSEZHb0I2ZGVBWnlYQVBta0RiUlVMT3IwMjJrYWtCTXc5YzJ5X3huNVEzLWRDbG9yaWJINVhTdFFRczZIRDNZcHM1VFFERmhleVJQTVlkd0xLYWxoUlh0dDBUTElKWEt0cEllNA?oc=5",
-      "published": "Fri, 04 Dec 2026 20:39:51 GMT",
+      "title": "アルゼンチンでシェール革命 LNG輸出「世界6位に」 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LbkF6TmdDMFduM29lMGtfRzl0NjJPWDd0dERQVHhRNE4xNGdtR3lnY3dsSDRnV2FmcUd5QjJHV093TEw5UEVrYkVITks2RlBzQUxSMkdaZEJWaWwxczhwZFNCQXRRS01XLW9NRQ?oc=5",
+      "published": "Sat, 05 Dec 2026 20:00:00 GMT",
       "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "後継つくれぬ中国・ロシア 上海市トップ失脚に透ける恐怖の心理 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FeU5KQ09ZUVVBNHQ3YllFWklfa3JiOGIxdzhHcGZIeXhoMjY5dUN1V0ZCMXJLVl9VSjAtcFZuV2JRclB6V2JiVnFPMTNLc21jYXFjR3M2Z2hTQWZFRWV1R1BsOW9LVzZHSElHMQ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 3,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "視る日経！ニュースNEXT▼米国株２３時間取引スタート！「眠らない市場」の行方 - テレビ東京",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2lvclB5XzQ3bE9KNGw5MzB5Y2dWSnpfMENRUHJWUFphVnhQWm1MN2toQmNWTGVudjgtODAwc2lWc2JjaTVLMk1iU1ZiZ1NCaktRSGtUeGZwS0tITDVDS2VZOVA0TVlhZnUyNjBRdTR0U2FKVUxtakpuRV96VDkxLVRLMTY1NUV0a3J0YUd2LVNLUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:49:38 GMT",
+      "source": "Google News 日本経済",
+      "score": 3,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
+      "published": "Sun, 06 Dec 2026 05:03:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
+      "published": "Sat, 05 Dec 2026 21:51:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86881",
+      "published": "Sat, 05 Dec 2026 21:12:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "アララが調査結果公表 情報流出は約8200万件で確定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86801",
+      "published": "Sat, 05 Dec 2026 16:43:41 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "ホンダ 次期社長に49歳の四竈真人取締役で調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86774",
+      "published": "Sat, 05 Dec 2026 15:16:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
     },
     {
       "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
@@ -120,57 +160,9 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
-    },
-    {
-      "title": "成長戦略実行計画案 “来年度から5年間を「集中投資期間」に”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86633",
-      "published": "Fri, 04 Dec 2026 23:54:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「109シネマズ」 不正アクセス調査のため今月7日休館へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86636",
-      "published": "Fri, 04 Dec 2026 23:29:39 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
-      "published": "Fri, 04 Dec 2026 22:24:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "京王電鉄 サイバー攻撃で営業利益見通しを20億円下方修正",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86551",
-      "published": "Fri, 04 Dec 2026 19:23:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "情報漏えいの楽天証券 セキュリティー対策が不十分",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86547",
-      "published": "Fri, 04 Dec 2026 19:16:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
     }
   ],
   "top_articles": [
-    {
-      "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-      "published": "Fri, 04 Dec 2026 02:55:47 GMT",
-      "source": "Google News 日本経済",
-      "score": 23,
-      "category": "為替・金利"
-    },
     {
       "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
       "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
@@ -180,12 +172,20 @@
       "category": "為替・金利"
     },
     {
-      "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
-      "published": "Sat, 05 Dec 2026 05:01:00 +0900",
+      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
+    },
+    {
+      "title": "政府「エッセンシャルサービス」AI導入加速へ 中小企業支援も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+      "published": "Sat, 05 Dec 2026 16:55:00 +0900",
       "source": "NHK 経済",
       "score": 15,
-      "category": "政策・財政"
+      "category": "企業・産業"
     }
   ]
 }
