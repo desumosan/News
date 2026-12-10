@@ -1,69 +1,109 @@
 {
-  "updated_at": "2026-12-09T06:32:13.590811+00:00",
+  "updated_at": "2026-12-10T10:15:21.306878+00:00",
   "articles": [
     {
-      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】 - 現代ビジネス",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dXE5Q2pya0hRX0twR2lEYjJaVFJINjJlQnJOdEMyeXZyS3IzZDZMWW9zMlBld1FqTXRVbUdpRFhULUhiTm4tU19jY0xMb1U?oc=5",
-      "published": "Sun, 06 Dec 2026 21:00:30 GMT",
+      "title": "日本経済指標【国内企業物価】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pNTlxUUtFQkQwQkdHSDUzTnNNZ1FuMG42UFRqalB1cC1GR0NwWkRiZG9KOTlyRjVVWmFsdHZCLU9SZFQyZTVHdw?oc=5",
+      "published": "Wed, 09 Dec 2026 23:50:43 GMT",
       "source": "Google News 日本経済",
-      "score": 34,
+      "score": 20,
+      "category": "為替・金利"
+    },
+    {
+      "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QQ2ZoYkllcXRtN2RnWlZjUGRGQzFSUHNzVFhnSTd1aC1pMHBMci1IODlLT2VzdFNKc1hjcHlZY1dtOW1leXBxSVlwb3F3NnlFOXRTaEZUb2VnVlBjWjJhQy1yMmJxV1FPZHdzbG56dDBBalh6ajBuNC04amZhdw?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:55 GMT",
+      "source": "Google News 日本経済",
+      "score": 20,
       "category": "金融政策"
     },
     {
-      "title": "中国 11月消費者物価指数 5か月連続で1%下回る",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
-      "published": "Wed, 09 Dec 2026 12:06:00 +0900",
+      "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - ニューズウィーク日本版",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42OWhLa01uTjV5YmEyZWUzS0JhRnNJUUpVV245ZlpzNzZRcjBWN2E5bnhSUTRqSUxTMTVkTWVNR1UyWlZRWXhJbVl6RkFoZXpqWEUtS2VfdXNHZw?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 20,
+      "category": "金融政策"
+    },
+    {
+      "title": "円相場 小幅な値動き 米消費者物価指数見極めか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89467",
+      "published": "Thu, 10 Dec 2026 18:43:08 +0900",
       "source": "NHK 経済",
-      "score": 22,
+      "score": 19,
       "category": "物価・家計"
     },
     {
-      "title": "実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uNnp3WXUyUlRrLUJhMmV5UzJNVEVFdy1mV3BWNE1tanNpVS10WmhPRm84WS1idG50Qi0xSHd2bGNZY2lSRFdRZl9IZmIySmN2djVkem1kSDlxZW9CRFR3TllZa28yZktqd3JySw?oc=5",
-      "published": "Mon, 07 Dec 2026 23:56:18 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "景気・雇用"
-    },
-    {
-      "title": "株価 値下がり 半導体関連中心に売り注文",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88841",
-      "published": "Wed, 09 Dec 2026 11:55:39 +0900",
+      "title": "カナダの中央銀行が2会合連続の利上げ インフレ抑制で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89338",
+      "published": "Thu, 10 Dec 2026 02:28:00 +0900",
       "source": "NHK 経済",
-      "score": 12,
-      "category": "企業・産業"
+      "score": 19,
+      "category": "金融政策"
     },
     {
-      "title": "日経平均、反落で始まる 米半導体株安で - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13RkNBbkpZS2ZvTE9scV92bUpqUmNKOFZyZ1BCYlRNM3U4QU55TFVkWWRVZl9XdW9MQzNSdzR1dldmZDE0cHlJS1FZdXBGRlJSeVpGbGt6SWtONFJPVUFRT09UenpYSFlzRXV2ZQ?oc=5",
-      "published": "Wed, 09 Dec 2026 00:07:09 GMT",
+      "title": "FRB、2会合ぶり0.25%利上げ インフレ抑止へ27年も2〜3回見通し - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2NrNVlLdDk2T0IxNmtFYUprWC1kNUd2NjVuRWliZEZCUDRla2dBMzkxbk5EeFQ2Y0FLaVFVYWMzNkFJYmZRVmJva0wxYThzdktkSlVyWEpkaTJhMlNzbnNMNEZIU0N4bThqdA?oc=5",
+      "published": "Wed, 09 Dec 2026 19:02:28 GMT",
       "source": "Google News 日本経済",
+      "score": 17,
+      "category": "金融政策"
+    },
+    {
+      "title": "消費税減税で影響の外食産業 支援策固まる クーポン発行支援も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89325",
+      "published": "Thu, 10 Dec 2026 05:09:00 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "政策・財政"
+    },
+    {
+      "title": "企業物価指数 11月は7.7％上昇 石油関連製品の値上がりを反映",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89360",
+      "published": "Thu, 10 Dec 2026 09:23:00 +0900",
+      "source": "NHK 経済",
+      "score": 14,
+      "category": "物価・家計"
+    },
+    {
+      "title": "円相場 一時1ドル＝161円台後半 FRB“利上げ前向き”観測で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89351",
+      "published": "Thu, 10 Dec 2026 07:09:26 +0900",
+      "source": "NHK 経済",
       "score": 11,
-      "category": "企業・産業"
+      "category": "金融政策"
     },
     {
-      "title": "日経平均株価、456円14銭安で始まる - 寄り付き解説 きょうのトピック - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ea0xIbTBjcHU3WmJwSXJSVG1TNE5mbV9Hd2FMNnhXS0tfZUNDeHYzdnozN28tMkNlT2NUSU81YUdNM3k4RVB1bnRLU1ZJbFowUFY4Zw?oc=5",
-      "published": "Wed, 09 Dec 2026 00:25:04 GMT",
-      "source": "Google News 日本経済",
+      "title": "FRB利上げ決定 来年さらに2回の利上げ想定 円相場への影響焦点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de89307",
+      "published": "Thu, 10 Dec 2026 08:23:00 +0900",
+      "source": "NHK 経済",
       "score": 11,
-      "category": "経済ニュース"
+      "category": "金融政策"
     },
     {
-      "title": "日本経済のリスク AIブーム後退より原油価格高騰のほうが影響大である可能性 野村證券・伊藤勇輝 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTzNKZk1Vb1AxeTdVQUhpeGtjNGMzY0Z6dUFrbFBvYnIxRy1fWHppRlVKdTlsUHVabFZPNEpNWk5YSDUwdVJhYVlBTHdHNEthem5pNl9sN3ZJWVBiYi1J?oc=5",
-      "published": "Mon, 07 Dec 2026 01:31:08 GMT",
-      "source": "Google News 日本経済",
+      "title": "円相場 値下がり 米で利上げペース早まるとの観測から",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de89190",
+      "published": "Wed, 09 Dec 2026 18:08:38 +0900",
+      "source": "NHK 経済",
+      "score": 11,
+      "category": "金融政策"
+    },
+    {
+      "title": "大企業の景況感 2期連続プラスに AI利用拡大背景",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89463",
+      "published": "Thu, 10 Dec 2026 12:17:24 +0900",
+      "source": "NHK 経済",
       "score": 10,
       "category": "企業・産業"
     },
     {
-      "title": "東京と地方の税収格差是正めぐり賛否相次ぐ 自民 税制調査会",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88631",
-      "published": "Tue, 08 Dec 2026 19:49:07 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "title": "日本経済のリスク AIブーム後退より原油価格高騰のほうが影響大である可能性 野村證券・伊藤勇輝 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTzNKZk1Vb1AxeTdVQUhpeGtjNGMzY0Z6dUFrbFBvYnIxRy1fWHppRlVKdTlsUHVabFZPNEpNWk5YSDUwdVJhYVlBTHdHNEthem5pNl9sN3ZJWVBiYi1J?oc=5",
+      "published": "Wed, 09 Dec 2026 14:47:16 GMT",
+      "source": "Google News 日本経済",
+      "score": 10,
+      "category": "企業・産業"
     },
     {
       "title": "2026～2027年度日本経済見通し（2026年12月）（2026年7-9月期GDP2次速報後改定） - 第一ライフ資産運用経済研究所",
@@ -74,89 +114,49 @@
       "category": "景気・雇用"
     },
     {
-      "title": "クリスマスケーキ平均4857円、5年前から1000円高く 原材料高響く - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vNzJWMnFlai1nQTNRRldvYXN6X3U1b3AtRXgxZUZiUEJxNVdvcWhwTW8zNk9QbmdYbXJrb2VVckNQa09ONXZUZGtrYmJkZ0JEYm51WVllc0JfZk5UandYMndFMXItWW9ZaFRYMA?oc=5",
-      "published": "Wed, 09 Dec 2026 03:38:44 GMT",
-      "source": "Google News 日本経済",
-      "score": 8,
-      "category": "為替・金利"
-    },
-    {
-      "title": "成長戦略の計画案 国内生産半導体の売上高 2030年15兆円に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
-      "published": "Tue, 08 Dec 2026 20:18:31 +0900",
+      "title": "東建コーポレーション サイバー攻撃受け今月の決算発表を延期",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89650",
+      "published": "Thu, 10 Dec 2026 17:39:00 +0900",
       "source": "NHK 経済",
       "score": 7,
       "category": "企業・産業"
     },
     {
-      "title": "【きょうのおはBiz 12月9日(水)】AI導入の“伝道師” FDEとは",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88762",
-      "published": "Wed, 09 Dec 2026 11:42:30 +0900",
-      "source": "NHK 経済",
-      "score": 6,
+      "title": "決算:日本製紙株、旧村上ファンド系が買い増し 保有比率11.91%に - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jaXROTXVJQ3pyVTlRMHdnZG1IWlBQVXFmSUFyem05bjU4bURKR1J4SzhQRTNvYld1Y1hid1lLd1dHakRIellyYkMtRTVqalI3Yzl4U29BU1lBUHNiQXVTZE9YaGtSV3JkWFdxRw?oc=5",
+      "published": "Thu, 10 Dec 2026 09:57:09 GMT",
+      "source": "Google News 日本経済",
+      "score": 5,
       "category": "企業・産業"
     },
     {
-      "title": "トランプ氏「政府閉鎖ならウクライナ支援停止」 日韓にも言及 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CR01jXzU4LUlCbHBNOVpaVE5tRGtITnlsR3NiUExIbUh0WGNQMWFIVTQ5Q1MyOHY0Xy1HRS1EYl9TaVIwZ0V2NVE2ZkhtNnlxb2U1bFUzVlNad3JZSHRhTm1VRXZwTGluU2w0eA?oc=5",
-      "published": "Tue, 08 Dec 2026 14:06:37 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
-      "category": "政策・財政"
-    },
-    {
-      "title": "大塚製薬、ADHD治療薬を米国で処方開始 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FWWFRZkRQSUJ2MWprN3F0aGdTaWFSazA1V1p1MVN4VkRJd0s2MXpjc296NE9nVlRJRGdtUDFCZnVvZkJGUi01OFVJLUgtVFQxcDhFSURkTG1WRERGYy1RMnczdjM4Nng5VjZGZg?oc=5",
-      "published": "Wed, 09 Dec 2026 05:14:22 GMT",
+      "title": "愚かすぎる「高市外交」。中国と宥和し中国で稼ぐ。そうしなければ日本経済はますます衰退する！（山田順） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3E4VGhHREFVVUJ2TFJoVDM3WHk4ODdiV1pyR2FMTVhoWVBQYm1Td3ZRM2VuUnVvOHYwVGR5S3JYLVRPa2lxdl9DSlVvLUNrYVQzeENVbVIwSmY1QVpKWktJOWhDaGJQSy12bjFfbktlUWZpWVpNVDk5WC1MdV93TkF6dWFqY2ZU?oc=5",
+      "published": "Tue, 08 Dec 2026 12:26:59 GMT",
       "source": "Google News 日本経済",
       "score": 3,
       "category": "経済ニュース"
     },
     {
-      "title": "エネルギー・金属鉱物資源機構 機能強化の改正法が成立",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88964",
-      "published": "Wed, 09 Dec 2026 15:25:03 +0900",
+      "title": "学研に不正アクセス 未成年者含む個人情報のべ約260万件漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89786",
+      "published": "Thu, 10 Dec 2026 19:00:13 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "三井住友信託銀行 住宅ローンの「5年ルール」など廃止へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88908",
-      "published": "Wed, 09 Dec 2026 12:53:00 +0900",
+      "title": "出光興産のカーシェアに不正アクセス 氏名など個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89574",
+      "published": "Thu, 10 Dec 2026 15:10:33 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "PASMO 西武の情報漏えい受けAndroidアプリへの移行停止",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88852",
-      "published": "Wed, 09 Dec 2026 12:15:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "防衛産業の投資“財政投融資を活用して支援”で調整",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88831",
-      "published": "Wed, 09 Dec 2026 12:10:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "EVやHVで使用の電池 国内リサイクル体制を2035年までに構築へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88704",
-      "published": "Wed, 09 Dec 2026 07:08:10 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "富国生命 学資保険などの預かり金残高の漏えいも明らかに",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88680",
-      "published": "Tue, 08 Dec 2026 22:44:17 +0900",
+      "title": "スルガ銀行不正融資 銀行と利用者間に中立の弁護士入り交渉へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89540",
+      "published": "Thu, 10 Dec 2026 15:01:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,28 +164,28 @@
   ],
   "top_articles": [
     {
-      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】 - 現代ビジネス",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dXE5Q2pya0hRX0twR2lEYjJaVFJINjJlQnJOdEMyeXZyS3IzZDZMWW9zMlBld1FqTXRVbUdpRFhULUhiTm4tU19jY0xMb1U?oc=5",
-      "published": "Sun, 06 Dec 2026 21:00:30 GMT",
+      "title": "日本経済指標【国内企業物価】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pNTlxUUtFQkQwQkdHSDUzTnNNZ1FuMG42UFRqalB1cC1GR0NwWkRiZG9KOTlyRjVVWmFsdHZCLU9SZFQyZTVHdw?oc=5",
+      "published": "Wed, 09 Dec 2026 23:50:43 GMT",
       "source": "Google News 日本経済",
-      "score": 34,
+      "score": 20,
+      "category": "為替・金利"
+    },
+    {
+      "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QQ2ZoYkllcXRtN2RnWlZjUGRGQzFSUHNzVFhnSTd1aC1pMHBMci1IODlLT2VzdFNKc1hjcHlZY1dtOW1leXBxSVlwb3F3NnlFOXRTaEZUb2VnVlBjWjJhQy1yMmJxV1FPZHdzbG56dDBBalh6ajBuNC04amZhdw?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:55 GMT",
+      "source": "Google News 日本経済",
+      "score": 20,
       "category": "金融政策"
     },
     {
-      "title": "中国 11月消費者物価指数 5か月連続で1%下回る",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
-      "published": "Wed, 09 Dec 2026 12:06:00 +0900",
-      "source": "NHK 経済",
-      "score": 22,
-      "category": "物価・家計"
-    },
-    {
-      "title": "実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uNnp3WXUyUlRrLUJhMmV5UzJNVEVFdy1mV3BWNE1tanNpVS10WmhPRm84WS1idG50Qi0xSHd2bGNZY2lSRFdRZl9IZmIySmN2djVkem1kSDlxZW9CRFR3TllZa28yZktqd3JySw?oc=5",
-      "published": "Mon, 07 Dec 2026 23:56:18 GMT",
+      "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - ニューズウィーク日本版",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42OWhLa01uTjV5YmEyZWUzS0JhRnNJUUpVV245ZlpzNzZRcjBWN2E5bnhSUTRqSUxTMTVkTWVNR1UyWlZRWXhJbVl6RkFoZXpqWEUtS2VfdXNHZw?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:00 GMT",
       "source": "Google News 日本経済",
-      "score": 14,
-      "category": "景気・雇用"
+      "score": 20,
+      "category": "金融政策"
     }
   ]
 }
