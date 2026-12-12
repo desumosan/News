@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-11T11:27:44.585450+00:00",
+  "updated_at": "2026-12-12T11:45:47.579301+00:00",
   "articles": [
-    {
-      "title": "日銀 17日から金融政策決定会合 利上げの方向で議論へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90032",
-      "published": "Fri, 11 Dec 2026 12:08:00 +0900",
-      "source": "NHK 経済",
-      "score": 30,
-      "category": "金融政策"
-    },
     {
       "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - Reuters",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QQ2ZoYkllcXRtN2RnWlZjUGRGQzFSUHNzVFhnSTd1aC1pMHBMci1IODlLT2VzdFNKc1hjcHlZY1dtOW1leXBxSVlwb3F3NnlFOXRTaEZUb2VnVlBjWjJhQy1yMmJxV1FPZHdzbG56dDBBalh6ajBuNC04amZhdw?oc=5",
@@ -18,20 +10,28 @@
       "category": "金融政策"
     },
     {
-      "title": "株価 2200円以上値下がり AI・半導体関連銘柄中心に売り注文",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
-      "published": "Fri, 11 Dec 2026 16:21:04 +0900",
-      "source": "NHK 経済",
-      "score": 16,
-      "category": "企業・産業"
-    },
-    {
-      "title": "消費税減税法案 参院特別委で否決 与党側“本会議で成立を”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-      "published": "Fri, 11 Dec 2026 20:25:16 +0900",
+      "title": "参院特別委 食料品の消費税減税関連法案 否決 法案の行方は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
+      "published": "Fri, 11 Dec 2026 23:02:32 +0900",
       "source": "NHK 経済",
       "score": 15,
       "category": "政策・財政"
+    },
+    {
+      "title": "日経平均株価、終値2249円43銭安の5万7564円61銭 - TOKYO CLOSING BELL 大引け解説 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNHZGc0FNaEhZcnJEZG5fUHhXRk1Nd1ZrWDI5Ym9BS0V6NXg1c0FkdGtLZXNvQVNRbnEwVEdDRVJxTmhxNEh2clV2Y3dwQjJselplcg?oc=5",
+      "published": "Fri, 11 Dec 2026 06:18:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 11,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+      "published": "Sat, 12 Dec 2026 07:34:46 GMT",
+      "source": "Google News 日本経済",
+      "score": 11,
+      "category": "経済ニュース"
     },
     {
       "title": "ことし7月以来の円安水準 片山財務相と三村財務官がけん制",
@@ -42,12 +42,28 @@
       "category": "為替・金利"
     },
     {
-      "title": "円相場 一時1ドル＝161円台後半に 約4か月半ぶり円安水準",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
-      "published": "Fri, 11 Dec 2026 07:21:42 +0900",
-      "source": "NHK 経済",
+      "title": "日本経済のリスク AIブーム後退より原油価格高騰のほうが影響大である可能性 野村證券・伊藤勇輝 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTzNKZk1Vb1AxeTdVQUhpeGtjNGMzY0Z6dUFrbFBvYnIxRy1fWHppRlVKdTlsUHVabFZPNEpNWk5YSDUwdVJhYVlBTHdHNEthem5pNl9sN3ZJWVBiYi1J?oc=5",
+      "published": "Fri, 11 Dec 2026 18:35:05 GMT",
+      "source": "Google News 日本経済",
       "score": 10,
-      "category": "為替・金利"
+      "category": "企業・産業"
+    },
+    {
+      "title": "WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
+      "published": "Sat, 12 Dec 2026 08:21:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "国税庁HPに不正アクセス ネット公売参加者の個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90485",
+      "published": "Sat, 12 Dec 2026 00:02:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
     },
     {
       "title": "2026～2027年度日本経済見通し（2026年12月）（2026年7-9月期GDP2次速報後改定） - 第一ライフ資産運用経済研究所",
@@ -58,12 +74,12 @@
       "category": "景気・雇用"
     },
     {
-      "title": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
-      "published": "Fri, 11 Dec 2026 11:30:00 +0900",
+      "title": "防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
+      "published": "Sat, 12 Dec 2026 17:20:00 +0900",
       "source": "NHK 経済",
       "score": 7,
-      "category": "企業・産業"
+      "category": "政策・財政"
     },
     {
       "title": "日立がSakana AIとフィジカルAIのセキュリティー対策で提携",
@@ -74,35 +90,67 @@
       "category": "企業・産業"
     },
     {
-      "title": "日経平均の現在地 7万円回復までの道のりは？ - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LT3lwZGZ2em1yVDJ3VEI0Rlo1dHp5djRGUTI3dzkwempNLXQ5OXJDcHU4eEFOWGVnR3FKNDJxbVBQNDk5UklWenEyUzA4YUpoOGlhWA?oc=5",
-      "published": "Thu, 10 Dec 2026 07:28:13 GMT",
+      "title": "ユニコーンと予備軍、上位10社中7割がAI集中 他産業育たぬリスク - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01aW9CXzA3R3kta0IxRS1DTmdZWTcya2JwRmRTcFprbGFBLU5sdnNvaTZkUHJvSVlsNmFkZzNaX2RyVERKOUNmQjBMN1JOblF3U1lFTndSelo1MDRwZGNLU0p1SFp1V0p0Rmt2Mg?oc=5",
+      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
       "source": "Google News 日本経済",
-      "score": 6,
+      "score": 4,
+      "category": "企業・産業"
+    },
+    {
+      "title": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90540",
+      "published": "Sat, 12 Dec 2026 11:46:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "Ｂｅｙｏｎｔ[674A]の株価・株主優待など。 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55TndWX2tWcnpTakZFU09oYlBEcldBc2VSMWh3cE5XWllNY2RMYkNZVUtoRUZOenVCNU44QU40YnpqQmYxTDI2cF85dFJoYWhweTlXSkV2Y2ZyUQ?oc=5",
-      "published": "Thu, 10 Dec 2026 23:33:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
+      "title": "楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90483",
+      "published": "Sat, 12 Dec 2026 05:47:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "東京都心マンション、中国人需要8割減も 晴海フラッグは1割値下がり - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yLU1IS0prM1l0eG9fY2dqWGwwbEk1WXB6VlVyWkc0aHpFVXlVV0lPOU90em1yREQxTW5BVk52b1ZpLTZzRjRUeTJ4WThKM29WTS1GUllRR0JMYmlEaFZuNjNHUzhMcWh4aVhXZw?oc=5",
-      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 3,
+      "title": "サイバー攻撃で出荷停止 サントリー 代替システムで出荷再開へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90434",
+      "published": "Sat, 12 Dec 2026 05:39:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "愚かすぎる「高市外交」。中国と宥和し中国で稼ぐ。そうしなければ日本経済はますます衰退する！（山田順） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3E4VGhHREFVVUJ2TFJoVDM3WHk4ODdiV1pyR2FMTVhoWVBQYm1Td3ZRM2VuUnVvOHYwVGR5S3JYLVRPa2lxdl9DSlVvLUNrYVQzeENVbVIwSmY1QVpKWktJOWhDaGJQSy12bjFfbktlUWZpWVpNVDk5WC1MdV93TkF6dWFqY2ZU?oc=5",
-      "published": "Tue, 08 Dec 2026 12:26:59 GMT",
-      "source": "Google News 日本経済",
-      "score": 3,
+      "title": "「ブレイブソフト」不正アクセス 約198万件情報漏えいのおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90466",
+      "published": "Fri, 11 Dec 2026 23:34:53 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "トライアルHD 約1万人分の個人情報流出 マイナカードも1件",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90465",
+      "published": "Fri, 11 Dec 2026 23:27:15 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "国交相 京都市のバス二重価格「差別的取り扱いにあたらず」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90446",
+      "published": "Fri, 11 Dec 2026 21:17:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "不正アクセス 全銀協「重く受け止め 責任もって取り組む」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90439",
+      "published": "Fri, 11 Dec 2026 21:01:07 +0900",
+      "source": "NHK 経済",
+      "score": 2,
       "category": "経済ニュース"
     },
     {
@@ -112,65 +160,9 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
-    },
-    {
-      "title": "円相場 値下がり 一時1ドル＝161円台後半に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90366",
-      "published": "Fri, 11 Dec 2026 18:22:50 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「フュージョンエネルギー推進法」が成立",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90260",
-      "published": "Fri, 11 Dec 2026 17:58:29 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "GMOのグループ会社 レンタルサーバーから顧客データ漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90201",
-      "published": "Fri, 11 Dec 2026 16:17:32 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "【詳細】楽天証券 資産情報漏えい対象に1人2000円相当支払い",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
-      "published": "Fri, 11 Dec 2026 20:01:30 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "【きょうのおはBiz 12/11】ホンダ新社長 49歳の開発部門出身者",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89956",
-      "published": "Fri, 11 Dec 2026 12:30:13 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "サントリー システム障害はサイバー攻撃 きょうは出荷できず",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
-      "published": "Fri, 11 Dec 2026 19:15:57 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
     }
   ],
   "top_articles": [
-    {
-      "title": "日銀 17日から金融政策決定会合 利上げの方向で議論へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90032",
-      "published": "Fri, 11 Dec 2026 12:08:00 +0900",
-      "source": "NHK 経済",
-      "score": 30,
-      "category": "金融政策"
-    },
     {
       "title": "米国の経済金融情勢、為替や日本経済への影響注視＝米利上げで官房長官 - Reuters",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QQ2ZoYkllcXRtN2RnWlZjUGRGQzFSUHNzVFhnSTd1aC1pMHBMci1IODlLT2VzdFNKc1hjcHlZY1dtOW1leXBxSVlwb3F3NnlFOXRTaEZUb2VnVlBjWjJhQy1yMmJxV1FPZHdzbG56dDBBalh6ajBuNC04amZhdw?oc=5",
@@ -180,12 +172,20 @@
       "category": "金融政策"
     },
     {
-      "title": "株価 2200円以上値下がり AI・半導体関連銘柄中心に売り注文",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
-      "published": "Fri, 11 Dec 2026 16:21:04 +0900",
+      "title": "参院特別委 食料品の消費税減税関連法案 否決 法案の行方は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
+      "published": "Fri, 11 Dec 2026 23:02:32 +0900",
       "source": "NHK 経済",
-      "score": 16,
-      "category": "企業・産業"
+      "score": 15,
+      "category": "政策・財政"
+    },
+    {
+      "title": "日経平均株価、終値2249円43銭安の5万7564円61銭 - TOKYO CLOSING BELL 大引け解説 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNHZGc0FNaEhZcnJEZG5fUHhXRk1Nd1ZrWDI5Ym9BS0V6NXg1c0FkdGtLZXNvQVNRbnEwVEdDRVJxTmhxNEh2clV2Y3dwQjJselplcg?oc=5",
+      "published": "Fri, 11 Dec 2026 06:18:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 11,
+      "category": "経済ニュース"
     }
   ]
 }
