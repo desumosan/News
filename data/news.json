@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T15:57:46.731922+00:00",
+  "updated_at": "2026-12-16T09:44:15.568869+00:00",
   "articles": [
     {
-      "title": "日経平均反発 AI・半導体株に買い戻し、原油安追い風に空運など上昇 - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zYkU2VWt4dllNXzVhU25PeF9UMElHV0NSNFBVVGFJLTUtcUg2MHhma0pmaFlieHpuWmw5RDhKaDVGMVdpbUE4eUllaUplNC1INk9JQg?oc=5",
-      "published": "Mon, 14 Dec 2026 07:40:27 GMT",
+      "title": "日銀、今年3度目の利上げへ…なぜペースアップ？ 人手不足・賃上げ背景に 日本経済は新たな局面へ【 #きっかけ解説 】 - 日テレNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JUl9NWF9SOEdETmJISmcxOTVZMF9xdHJiOWdKVWhybkFZV3lyZmMtRl8tYUdyUWZmeXhjQ3JUdFhVYTlQTXBIM2Jhc1NFR0NqZmNqTGFzN3Z6RlN0NFAwRlNDdGhTRFdvUmxCNk9jMm54dkJDSnh0ZVlFNjg?oc=5",
+      "published": "Wed, 16 Dec 2026 02:52:00 GMT",
       "source": "Google News 日本経済",
-      "score": 21,
-      "category": "企業・産業"
+      "score": 19,
+      "category": "金融政策"
     },
     {
       "title": "アメリカ財務省 サハリン2の日本の輸入許可延長",
@@ -18,12 +18,12 @@
       "category": "政策・財政"
     },
     {
-      "title": "日経平均終値485円安 銀行株が弱気相場入り、三菱UFJが7カ月ぶり安値 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CS1h6QktSc0k3Uk1OMFR2TWx4OFhWX0dZcXFNZmI4TldrNE8tY1FPNDl3SzRkb1BDUU0xSXBYd0RvSHRmMl9TXzZUUy1WVF9qUXFMdTZEaDNBZXJteUM3Yy0xUGFuRnNydkFOYg?oc=5",
-      "published": "Tue, 15 Dec 2026 02:45:31 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "為替・金利"
+      "title": "日経平均株価 小幅に値下がり 午後は買い戻し強まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92321",
+      "published": "Wed, 16 Dec 2026 16:10:51 +0900",
+      "source": "NHK 経済",
+      "score": 13,
+      "category": "経済ニュース"
     },
     {
       "title": "北陸新幹線延伸、政府が来年度予算案に着工調整費計上で調整",
@@ -34,6 +34,14 @@
       "category": "政策・財政"
     },
     {
+      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+      "published": "Wed, 16 Dec 2026 18:31:00 +0900",
+      "source": "NHK 経済",
+      "score": 11,
+      "category": "金融政策"
+    },
+    {
       "title": "半導体など世界市場見通し AI普及で2030年はことしの1.6倍に",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92084",
       "published": "Tue, 15 Dec 2026 19:46:38 +0900",
@@ -42,28 +50,76 @@
       "category": "企業・産業"
     },
     {
-      "title": "株価 値下がり AIへの規制強化で投資減速の見方広がる",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91928",
-      "published": "Tue, 15 Dec 2026 16:59:33 +0900",
-      "source": "NHK 経済",
+      "title": "日経平均株価、終値165円10銭安の5万8033円11銭 - TOKYO CLOSING BELL 大引け解説 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tMEJKdEpZZ2JXZlRKREtKaXVMN3lZM2xxbjA3LWt3ZHNSMWpLbkxhbEdMazNuc2Y2NHRDMUlVN1ZCN0FLZTJiV2RvUUhaOFN2cDk2dQ?oc=5",
+      "published": "Wed, 16 Dec 2026 06:18:00 GMT",
+      "source": "Google News 日本経済",
       "score": 11,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "租税特別措置 適用額上位10社の社名公表へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92408",
+      "published": "Wed, 16 Dec 2026 15:36:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "11月の貿易収支 1兆2166億円の赤字 赤字は7か月連続",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92212",
+      "published": "Wed, 16 Dec 2026 11:15:00 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "日本経済指標【機械受注】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEZ0V0enhtRm1HNW56dXd4cXVPcmlTVUVLR29Qakd5SjFiUlVSRFFxaUgtcFBDY1dicldzQVNveERiN29ld1BtdA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:50:43 GMT",
+      "source": "Google News 日本経済",
+      "score": 8,
+      "category": "為替・金利"
+    },
+    {
+      "title": "2026年 景気シンポジウム「日本経済の現状と展望」開催｜News&Topics - 中京大学",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkZi1YZmJNWGtRSTNrVVA1cFhaVnNaTFE0aksyNUMwT2F3eS16WmxGdGxreHVTTjExODJ3SzNvZGFEcWxWTnhDQkdGdTRBSmtzOEpCcnQxVmJyRW5lZzRuMw?oc=5",
+      "published": "Wed, 16 Dec 2026 03:19:47 GMT",
+      "source": "Google News 日本経済",
+      "score": 7,
+      "category": "景気・雇用"
+    },
+    {
+      "title": "きょうのおはBiz 12/16(水) 金融機関にAIの防御的活用呼びかけ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92220",
+      "published": "Wed, 16 Dec 2026 11:11:14 +0900",
+      "source": "NHK 経済",
+      "score": 6,
       "category": "企業・産業"
     },
     {
-      "title": "自民議員連盟“成長投資の抜本的な拡充を”来年度予算案で要望",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
-      "published": "Tue, 15 Dec 2026 19:13:00 +0900",
+      "title": "金融機関にAIを活用した防御対策を呼びかけ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92142",
+      "published": "Wed, 16 Dec 2026 06:16:56 +0900",
       "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "score": 6,
+      "category": "企業・産業"
     },
     {
-      "title": "新築マンション短期売買 52％に税率引き上げへ 自民税制調査会",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91864",
-      "published": "Tue, 15 Dec 2026 16:12:00 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "title": "日経平均の今週の予想レンジは5万7000円-6万1000円 - マネクリ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5taF9HQ1hvRE84RmZhWnlxNzlrRTVaR3R2bnFON3JleUI2Yms5SVEtTFNDYlRwYzlKZXN3allST1Q5ODE0U2JjLW9xcUw3Qjl5a0F3LdIBV0FVX3lxTE1XTkZJekI5TU1zM21MQ3hVWXZzYVdEaE9lXzBrenhOMUVVNVUzOVlCS2RrM0lMUndMWEt5aUE5czdGT0Vtb1BGRi1SUGx4RmRvTTFKYnVKMA?oc=5",
+      "published": "Mon, 14 Dec 2026 00:48:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "日本経済指標【通関ベース貿易収支】 - みんかぶ",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tVTYzZUt6Z1lfaHZnX3ZzVVBzbktVeDZ4VlJ1S0U2d2g5Z1pWcWxyTDNWUWthX3ZwcnFjWWNoa3pfX1R4c3c?oc=5",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
     },
     {
       "title": "日経「SKハイニックス、日本に数兆ウォン投入して初の半導体工場建設を推進」（中央日報日本語版） - Yahoo!ニュース",
@@ -74,89 +130,33 @@
       "category": "企業・産業"
     },
     {
-      "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5",
-      "published": "Tue, 15 Dec 2026 08:20:57 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「AIと歩む、日本経済の未来」 - ラジオNIKKEI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NGFTTi1xOXpVS2h5WUNENmktXzZCRnJNWjFOUXVucWUwYTNKQldEVjRBU3RJSjlGclhGck1XSmhtWmdTVVNNS2ZQUnExX1dKVXdkRGRUcDFFSTg?oc=5",
-      "published": "Tue, 15 Dec 2026 08:33:30 GMT",
+      "title": "OpenAI、賞金100万ドルの数学難問「ビール予想」を解決と発表 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EcDNmczhzTF90TWpGdjFJU1p3MWp0cEpoTXVTMkszb2NmZGdvVmpfaGo5cVJUN2hURnFreTl4eHRBeGpRN21ESkp5VnhfM2xzRmRLWVRiTTdCcFVqcldUNmZLcjhyNWJ5bXllaA?oc=5",
+      "published": "Wed, 16 Dec 2026 08:06:49 GMT",
       "source": "Google News 日本経済",
       "score": 4,
       "category": "企業・産業"
     },
     {
-      "title": "企業広告は採用にも効く？ 日本経済社の2つの調査から見えた「共感」を生むコーポレートストーリーとは - AdverTimes.（アドタイ） by 宣伝会議",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQUV2X2pWVHlJVWN0c2NvTl8tU1hmcC1zWVVfZERmLTRuVE8zWE00S19PcHZCNmVKcWZZaE5QTkF6eWxYWDlGNWVRTkx4TkRrbmNzUHVXVUk2ME5VR2t3?oc=5",
-      "published": "Tue, 15 Dec 2026 03:02:20 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
-    },
-    {
-      "title": "卵の小売価格が過去最高に 供給不足に年末需要重なる",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92164",
-      "published": "Tue, 15 Dec 2026 23:47:36 +0900",
+      "title": "11月の外国人旅行者は362万人余 韓国などが全体押し上げ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92540",
+      "published": "Wed, 16 Dec 2026 18:07:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "いよぎんホールディングスと愛媛銀行 経営統合で最終合意",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92081",
-      "published": "Tue, 15 Dec 2026 19:39:00 +0900",
+      "title": "宝HD臨時株主総会 社外取締役1人を解任 米投資ファンド提案",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+      "published": "Wed, 16 Dec 2026 17:35:45 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "バローHD 従業員らの個人情報のべ14万件余漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92079",
-      "published": "Tue, 15 Dec 2026 19:35:54 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ルネサス シャープの亀山第2工場を850億円で取得",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92077",
-      "published": "Tue, 15 Dec 2026 19:28:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "コーセー オンラインカウンセリング利用者の個人情報漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92078",
-      "published": "Tue, 15 Dec 2026 19:21:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "日本航空も国内線で2歳以上から座席の購入が必要に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de92073",
-      "published": "Tue, 15 Dec 2026 19:19:54 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "三井のリハウス 査定情報など733件が漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91933",
-      "published": "Tue, 15 Dec 2026 17:28:28 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「タイムズカー」のパーク24 西川社長辞任へ 情報漏えいで引責",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91907",
-      "published": "Tue, 15 Dec 2026 18:13:06 +0900",
+      "title": "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+      "published": "Wed, 16 Dec 2026 18:26:27 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,12 +164,12 @@
   ],
   "top_articles": [
     {
-      "title": "日経平均反発 AI・半導体株に買い戻し、原油安追い風に空運など上昇 - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zYkU2VWt4dllNXzVhU25PeF9UMElHV0NSNFBVVGFJLTUtcUg2MHhma0pmaFlieHpuWmw5RDhKaDVGMVdpbUE4eUllaUplNC1INk9JQg?oc=5",
-      "published": "Mon, 14 Dec 2026 07:40:27 GMT",
+      "title": "日銀、今年3度目の利上げへ…なぜペースアップ？ 人手不足・賃上げ背景に 日本経済は新たな局面へ【 #きっかけ解説 】 - 日テレNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JUl9NWF9SOEdETmJISmcxOTVZMF9xdHJiOWdKVWhybkFZV3lyZmMtRl8tYUdyUWZmeXhjQ3JUdFhVYTlQTXBIM2Jhc1NFR0NqZmNqTGFzN3Z6RlN0NFAwRlNDdGhTRFdvUmxCNk9jMm54dkJDSnh0ZVlFNjg?oc=5",
+      "published": "Wed, 16 Dec 2026 02:52:00 GMT",
       "source": "Google News 日本経済",
-      "score": 21,
-      "category": "企業・産業"
+      "score": 19,
+      "category": "金融政策"
     },
     {
       "title": "アメリカ財務省 サハリン2の日本の輸入許可延長",
@@ -180,12 +180,12 @@
       "category": "政策・財政"
     },
     {
-      "title": "日経平均終値485円安 銀行株が弱気相場入り、三菱UFJが7カ月ぶり安値 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CS1h6QktSc0k3Uk1OMFR2TWx4OFhWX0dZcXFNZmI4TldrNE8tY1FPNDl3SzRkb1BDUU0xSXBYd0RvSHRmMl9TXzZUUy1WVF9qUXFMdTZEaDNBZXJteUM3Yy0xUGFuRnNydkFOYg?oc=5",
-      "published": "Tue, 15 Dec 2026 02:45:31 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "為替・金利"
+      "title": "日経平均株価 小幅に値下がり 午後は買い戻し強まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92321",
+      "published": "Wed, 16 Dec 2026 16:10:51 +0900",
+      "source": "NHK 経済",
+      "score": 13,
+      "category": "経済ニュース"
     }
   ]
 }
