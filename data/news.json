@@ -1,26 +1,66 @@
 {
-  "updated_at": "2026-12-17T02:07:01.845769+00:00",
+  "updated_at": "2026-12-18T01:17:39.099610+00:00",
   "articles": [
     {
-      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
-      "published": "Thu, 17 Dec 2026 04:09:07 +0900",
+      "title": "日銀 金融政策決定会合2日目 利上げを決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+      "published": "Fri, 18 Dec 2026 05:11:00 +0900",
       "source": "NHK 経済",
       "score": 30,
       "category": "金融政策"
     },
     {
-      "title": "東証10時 日経平均は一段高 AI半導体に買い続く、一時1100円高 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:13:11 GMT",
+      "title": "日本経済指標【消費者物価指数】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lbC1TMjJHelByRFdmbDlmSzJJMEp5TzUyeHlPVUJ3aFVxckN3ZkpHODJ0WXVKOGVVUmFCNjUyeHZRVlVnN1NYeQ?oc=5",
+      "published": "Thu, 17 Dec 2026 23:31:50 GMT",
       "source": "Google News 日本経済",
-      "score": 23,
+      "score": 25,
       "category": "為替・金利"
     },
     {
-      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
-      "published": "Wed, 16 Dec 2026 18:31:00 +0900",
+      "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+      "published": "Fri, 18 Dec 2026 08:44:00 +0900",
+      "source": "NHK 経済",
+      "score": 19,
+      "category": "物価・家計"
+    },
+    {
+      "title": "視る日経！ニュースNEXT【日銀利上げで市場はどう動く…植田総裁会見を徹底解説】 - テレビ東京",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzRIblVaeHJqUnZTSmdKVEtES1J3VnoxRjdHQU5tV3RBVkVSN3Znd3NSS2NRQzF5alJ2SWxIZFVmXy1qcUM4MHNiOHR2Y241YVhQcWdMMm5fYXdqcWJ2QU5TcU9vWXE4Y2tKS3pwcVlKNjloT0FGeC13T0tfcWQ3Um5oV0pXdHBzdU1uVENXZnI3Zw?oc=5",
+      "published": "Thu, 17 Dec 2026 14:06:15 GMT",
+      "source": "Google News 日本経済",
+      "score": 19,
+      "category": "金融政策"
+    },
+    {
+      "title": "11月の消費者物価指数2.6%上昇 電気・ガス補助終了で押し上げ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdGZIYVNEbmJlMzhWN2tib09VNEdTSHEwZV9JY2JIRThJOTlMSS1KM1dPbWh5UU1SeUZEcXdrTXRBRVNZUzFjdUpzdDhZS3NEQnQ3a3pjVnZKcWtTSUctOVFzcFdEVXhPZFFnVQ?oc=5",
+      "published": "Fri, 18 Dec 2026 00:36:37 GMT",
+      "source": "Google News 日本経済",
+      "score": 17,
+      "category": "物価・家計"
+    },
+    {
+      "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+      "published": "Fri, 18 Dec 2026 06:58:05 +0900",
+      "source": "NHK 経済",
+      "score": 12,
+      "category": "企業・産業"
+    },
+    {
+      "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
+      "published": "Thu, 17 Dec 2026 23:53:00 +0900",
+      "source": "NHK 経済",
+      "score": 11,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
+      "published": "Fri, 18 Dec 2026 04:40:22 +0900",
       "source": "NHK 経済",
       "score": 11,
       "category": "金融政策"
@@ -34,129 +74,89 @@
       "category": "経済ニュース"
     },
     {
-      "title": "好調なAI関連輸出は日本経済を救うのか - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mNHlXMFBuV2hBNWZBODktcEJUUS03RjduTFdzQ2JHYUY5REE4dkx4NVRwTS1tbldscThlX2FaLWhldE14UERJRW9TbkE2aWN0Z0xGRVJyWG0xMjgzR1hncVA0MGhmZGlMSXlJN1g1Y2RwTlZmSk9RdllnZ3FVUnc?oc=5",
-      "published": "Wed, 16 Dec 2026 21:30:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 10,
-      "category": "企業・産業"
-    },
-    {
-      "title": "租税特別措置 適用額上位10社の社名公表へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92408",
-      "published": "Wed, 16 Dec 2026 15:36:00 +0900",
+      "title": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
+      "published": "Thu, 17 Dec 2026 18:50:00 +0900",
       "source": "NHK 経済",
       "score": 8,
       "category": "政策・財政"
     },
     {
-      "title": "政府 データセンターの騒音・排熱への対応強化へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92724",
-      "published": "Wed, 16 Dec 2026 22:03:00 +0900",
+      "title": "政府 データセンターの円滑な整備に向け行動計画を公表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93318",
+      "published": "Thu, 17 Dec 2026 19:40:00 +0900",
       "source": "NHK 経済",
       "score": 7,
       "category": "政策・財政"
     },
     {
-      "title": "2026年 景気シンポジウム「日本経済の現状と展望」開催｜News&Topics - 中京大学",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkZi1YZmJNWGtRSTNrVVA1cFhaVnNaTFE0aksyNUMwT2F3eS16WmxGdGxreHVTTjExODJ3SzNvZGFEcWxWTnhDQkdGdTRBSmtzOEpCcnQxVmJyRW5lZzRuMw?oc=5",
-      "published": "Wed, 16 Dec 2026 07:54:44 GMT",
-      "source": "Google News 日本経済",
-      "score": 7,
-      "category": "景気・雇用"
-    },
-    {
-      "title": "「防衛費の増額」などの歳出増は、経済成長による「税収増」で十分に賄える - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90SmpISkItY0dSYXVFNkpzYU10MFJsQUZUOHY4NDhqWHV5dEYyeHU5UU0tS0VlRWhORjF3TEVucUZQNHVWc04xZ2IzNTg?oc=5",
-      "published": "Wed, 16 Dec 2026 22:10:00 GMT",
+      "title": "日本カザフ経済官民合同協議会開催、デジタルやグリーン産業などでの協力可能性を議論(日本、カザフスタン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZVWptbHZZLTBTVUFOcmgybnE1MVhwajFLdmhpdE9KOWhOZTZhYjMzZTFXdTFacWllaS1TRlFJTXVncE5BVDBnTmdiaFJGSHZ0QzNyXzhOVFhfTlBzLXVCVmRObEg1N0pNYWM0RHlR?oc=5",
+      "published": "Thu, 17 Dec 2026 15:34:33 GMT",
       "source": "Google News 日本経済",
       "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "アメリカ議会上院 中国車などの販売・製造 禁止法案を可決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93012",
+      "published": "Thu, 17 Dec 2026 19:30:37 +0900",
+      "source": "NHK 経済",
+      "score": 5,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "三菱重工業－大幅に4日続伸 同社社長、原潜建造「政府要請あれば対応」 ＝日経(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0lQMW5ETVlBMWVHZ3FYTlVNRVphSFA2N2p5WDJEM2FLaVItRTBMemwwUV9LbnVFNzRsQ25TWFFrOHV3SENXZF8zdEpUUEdQRUJ1anpXUmdrQ3NjWHVrWjZLNkdxT3prYllma2M5c3llNVVuM0N1b3kxQmh0QkZPSFVsSGplQ00?oc=5",
+      "published": "Fri, 18 Dec 2026 00:38:03 GMT",
+      "source": "Google News 日本経済",
+      "score": 5,
       "category": "政策・財政"
     },
     {
-      "title": "日経「SKハイニックス、日本に数兆ウォン投入して初の半導体工場建設を推進」（中央日報日本語版） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1TzFzVGo0WDNFOHkzTF9vbGpBMXN0RWxLUjFEZENxX3Q1ZXBkak5ONGsyYWhJY3FZU3JhWmxaNlphVmN6U2tfOU9Ic0hTLVgxOXU5dU9maVlzVHU4amkxU2ttNXVPaFlhUEg4ekMweENKcVdNYlVBYk9uODFpQ2c?oc=5",
-      "published": "Tue, 15 Dec 2026 06:58:33 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
-      "category": "企業・産業"
-    },
-    {
-      "title": "パイフォトニクス[680A]の株価・株主優待など。 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wdUczQWFCUmdiMDlYcUNMUFd6dTRHWC1pMnVCZU5yMmo0S3NhQmdiMjFsQzBTeDd5OVY0SGEteVdPZjdSSDdtVFQybVVweG1yZUFVOFVweEdTdw?oc=5",
-      "published": "Thu, 17 Dec 2026 00:16:23 GMT",
+      "title": "ＩＧホールディングス[686A]の株価・株主優待など。 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kSWF5aktlY241OFJTYTloLXlFNS1SazVyVWlBM3dnX0RPOXlIb2dpcEkyTXBvYVo0RGdSMllFWTJpU0psenBCU0NORnFJdnVMUWlxeUlCSndOdw?oc=5",
+      "published": "Thu, 17 Dec 2026 23:43:10 GMT",
       "source": "Google News 日本経済",
       "score": 5,
       "category": "経済ニュース"
     },
     {
-      "title": "中国成長率「40年2.4%」、25年の半分以下に 日経センター予測 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83LWViRERaUVJ3a1dWaEFQb1UybWYxajJ6aVJCN3djYlRTSmFuTlo5ekNSMUZjNENmeXBjS0R0TnU5OVZjZ25xbHByaTBUUmR4VkNLaWgxSWQzUFZ4dGNkWTEtOTN0RzJCNUloaQ?oc=5",
-      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "title": "台湾と日本、「経済枠組み取決め」など複数の取り決め・覚書に署名 - ROC-Taiwan.org",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pNFFYdHFwTDBrOU1mRW40QW5rNWZabUZRak9vdWxRdHNDV3dVblkxb0xiRVdHbWpGTk02MF9XTkhuMUc3M0g1Y3c1eW1ody1fWWFjcUtjc3JQeXhsLVE?oc=5",
+      "published": "Thu, 17 Dec 2026 22:35:30 GMT",
       "source": "Google News 日本経済",
-      "score": 3,
+      "score": 4,
       "category": "経済ニュース"
     },
     {
-      "title": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
-      "published": "Thu, 17 Dec 2026 09:53:00 +0900",
+      "title": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93360",
+      "published": "Thu, 17 Dec 2026 21:31:43 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "IHI 航空機エンジン部品試験で社内ルール違反 一部の製造停止",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92788",
-      "published": "Thu, 17 Dec 2026 08:00:36 +0900",
+      "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
+      "published": "Thu, 17 Dec 2026 22:47:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92745",
-      "published": "Thu, 17 Dec 2026 03:57:26 +0900",
+      "title": "プルデンシャル生命 不適切な金銭受領が62億円に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93316",
+      "published": "Thu, 17 Dec 2026 20:09:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "アメリカ小売売上高11月は横ばい 消費の底堅さ続くかが焦点",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92760",
-      "published": "Thu, 17 Dec 2026 03:53:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "中部電 浜岡原発不正 元取締役に3160億円賠償求めよと株主請求",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92723",
-      "published": "Wed, 16 Dec 2026 21:57:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "りそな銀行 マンション管理組合の口座番号など漏えい可能性",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92678",
-      "published": "Wed, 16 Dec 2026 19:24:51 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "エヌビディア フアンCEOさらに多くの女性と関係の報道",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
-      "published": "Wed, 16 Dec 2026 18:52:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ニデック 今年度の半期報告書提出も“お墨付き”得られず",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92389",
-      "published": "Wed, 16 Dec 2026 18:44:28 +0900",
+      "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93314",
+      "published": "Thu, 17 Dec 2026 20:00:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,28 +164,28 @@
   ],
   "top_articles": [
     {
-      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
-      "published": "Thu, 17 Dec 2026 04:09:07 +0900",
+      "title": "日銀 金融政策決定会合2日目 利上げを決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+      "published": "Fri, 18 Dec 2026 05:11:00 +0900",
       "source": "NHK 経済",
       "score": 30,
       "category": "金融政策"
     },
     {
-      "title": "東証10時 日経平均は一段高 AI半導体に買い続く、一時1100円高 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:13:11 GMT",
+      "title": "日本経済指標【消費者物価指数】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lbC1TMjJHelByRFdmbDlmSzJJMEp5TzUyeHlPVUJ3aFVxckN3ZkpHODJ0WXVKOGVVUmFCNjUyeHZRVlVnN1NYeQ?oc=5",
+      "published": "Thu, 17 Dec 2026 23:31:50 GMT",
       "source": "Google News 日本経済",
-      "score": 23,
+      "score": 25,
       "category": "為替・金利"
     },
     {
-      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
-      "published": "Wed, 16 Dec 2026 18:31:00 +0900",
+      "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+      "published": "Fri, 18 Dec 2026 08:44:00 +0900",
       "source": "NHK 経済",
-      "score": 11,
-      "category": "金融政策"
+      "score": 19,
+      "category": "物価・家計"
     }
   ]
 }
