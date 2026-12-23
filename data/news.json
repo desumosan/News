@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-22T03:09:26.085316+00:00",
+  "updated_at": "2026-12-23T02:01:27.147462+00:00",
   "articles": [
     {
-      "title": "日経平均前引け 続伸 50円高の6万1489円 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWjJlWmFsUmpaUUUxMWRLVnpocWIwMnhERzdwZUJwUUNlWXcwczg0OXJUMEdYMTN6YXozTzVwZUtaMUtmaUJ1UkNna3BUOC0wZ1NDTFBqYXppVjVUQTNQb2lwbFNEWlZGY0dDVw?oc=5",
-      "published": "Tue, 22 Dec 2026 02:36:41 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "為替・金利"
+      "title": "日経平均株価 値下がり 半導体関連銘柄を中心に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95567",
+      "published": "Tue, 22 Dec 2026 16:13:19 +0900",
+      "source": "NHK 経済",
+      "score": 18,
+      "category": "企業・産業"
+    },
+    {
+      "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+      "published": "Tue, 22 Dec 2026 17:59:00 +0900",
+      "source": "NHK 経済",
+      "score": 16,
+      "category": "企業・産業"
     },
     {
       "title": "【浜矩子が斬る！ 日本経済】消費税減税がもたらす「カオス的玉突き現象」が怖い - JAcom 農業協同組合新聞",
@@ -18,12 +26,28 @@
       "category": "政策・財政"
     },
     {
-      "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-      "published": "Tue, 22 Dec 2026 05:25:12 +0900",
+      "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+      "published": "Wed, 23 Dec 2026 07:01:00 +0900",
       "source": "NHK 経済",
-      "score": 11,
-      "category": "経済ニュース"
+      "score": 12,
+      "category": "企業・産業"
+    },
+    {
+      "title": "円相場 小幅な値動き 為替介入への警戒感あり慎重な取り引き",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95887",
+      "published": "Tue, 22 Dec 2026 18:11:14 +0900",
+      "source": "NHK 経済",
+      "score": 10,
+      "category": "為替・金利"
+    },
+    {
+      "title": "きょうのおはBiz 12月22日(火) 今年度の名目GDP 700兆円突破へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95467",
+      "published": "Tue, 22 Dec 2026 13:12:33 +0900",
+      "source": "NHK 経済",
+      "score": 10,
+      "category": "景気・雇用"
     },
     {
       "title": "2026年度の名目GDP 初の700兆円突破の見通し",
@@ -42,121 +66,97 @@
       "category": "経済ニュース"
     },
     {
-      "title": "日本経済１５０年 物価タイムトラベル～“安いニッポン”その先へ～ 拡大版 - www.tv-tokyo.co.jp",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXhWREh4dXRXQ3RieU84eU9uanRXazM5TmtTV0RVbnBzOEZMRzNhUUVXRUNMRUZrMlA2THJlQ1ZfRnNkVDd3YUNqQUNLaGduVGk3S2VSUjdLNzNFN0Qwb0dnbWo1RTlNcTMtbmU0M0ptQ3dmS28tTGtEZWM2OXFhY2kxTmZUcHBaYmk5NFotUFFydw?oc=5",
-      "published": "Mon, 21 Dec 2026 18:12:56 GMT",
-      "source": "Google News 日本経済",
-      "score": 8,
-      "category": "物価・家計"
-    },
-    {
-      "title": "政府 「パワーGX戦略」を決定 原子力や再エネ活用強化へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95316",
-      "published": "Mon, 21 Dec 2026 19:07:00 +0900",
+      "title": "来年度予算案の編成大詰め 閣僚折衝始まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
+      "published": "Tue, 22 Dec 2026 18:44:00 +0900",
       "source": "NHK 経済",
-      "score": 7,
+      "score": 8,
       "category": "政策・財政"
     },
     {
-      "title": "関西財界代表団 北京で中国副首相と会談",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95055",
-      "published": "Mon, 21 Dec 2026 19:48:23 +0900",
+      "title": "日本のGDP、25年は世界4位を維持 1人あたり額は23位に - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XcGZ6S1J1cHRUWDFFanlmeS1tdTFuajNNV0xaT2FuN0ZZLWQzNGczRkktazRfM2lXTjcwYm05R0otcExJYVphQURUWUVkZFRzcm43TlZMbjBGengtbHlpcHM3MWZVeG50djF0VA?oc=5",
+      "published": "Tue, 22 Dec 2026 07:09:55 GMT",
+      "source": "Google News 日本経済",
+      "score": 8,
+      "category": "景気・雇用"
+    },
+    {
+      "title": "2026～2027年度日本経済見通し（2026年12月）（2026年7-9月期GDP2次速報後改定） - 第一ライフ資産運用経済研究所",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lb3JnaldFUzQxU0d6TG9MMGluTFlxYjZWTU14YWVnSHR5Y25QR2JCOENhUmFLWU12am1xZ3FnNUh4LWxOV1ZKWlhBTWp0TUU3LXJUQjJYLTAyNjA?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 8,
+      "category": "景気・雇用"
+    },
+    {
+      "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
+      "published": "Wed, 23 Dec 2026 05:40:22 +0900",
       "source": "NHK 経済",
-      "score": 5,
+      "score": 6,
+      "category": "企業・産業"
+    },
+    {
+      "title": "メガバンクが預金獲得へ中小企業向け金融サービスを強化",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96014",
+      "published": "Wed, 23 Dec 2026 05:15:14 +0900",
+      "source": "NHK 経済",
+      "score": 6,
+      "category": "企業・産業"
+    },
+    {
+      "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
+      "published": "Wed, 23 Dec 2026 01:11:19 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
       "category": "経済ニュース"
     },
     {
-      "title": "冬ボーナス「3社に1社」100万円超、AI特需で増額業種8割 日経調査 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQUJfanh2RVVQR3d2WTl6OTF6bWhnMFRSTGxCTi03WWJUdWVJb2JXbTMwMk14Z0d5QW1IeHBaYlIyakppSXl1cUsyS2dFRFB0QlJzTEhXZ3c4aXdreVRZSkdKWng0eEhZRW1zZQ?oc=5",
-      "published": "Mon, 21 Dec 2026 09:00:00 GMT",
+      "title": "ブラジル、農産物輸出で世界首位迫る 「不毛の大地」変貌の裏に日本 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeHc0b3JLQnZ6OENjT3hXR3RFTzJVQjJTeTlLaERobzBhTlZ0WkJ1eDZraWRwNXY5QVpYZVZNZ21iMG5iNXZhU3BmV1JERDdyOEVQdXAzMEZabkpxdms5N0o5ZEoxYTBDdnotWA?oc=5",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "日経平均、続落で始まる 米ハイテク株安で - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNnVIalhGVjM1RXRDNFZvZDNnbDZfcWdodDhDQTFNQVpzNi1tUWJWWW9JOVF6UVhESmF5WHhzR1Z2VmR2V0liR2xqMDROUnNDRXEyT3AxQlBhNUFpeFNKazlYeVYzaTJVTkFSMg?oc=5",
+      "published": "Wed, 23 Dec 2026 00:10:54 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BekUyaGYzVElsazBZS0RtYkJsaXZQZFBrQktyZS1xencxWTd0VW83c0RGZV9QVDl4UmZTYlpBeTdZVVl2Tm5tdExGYlN1bldacFlESk5aeXZxUkswV3VQTlJZTzBkTWM1dWdnSw?oc=5",
+      "published": "Tue, 22 Dec 2026 21:20:42 GMT",
       "source": "Google News 日本経済",
       "score": 4,
       "category": "企業・産業"
     },
     {
-      "title": "OpenAIのAIまた暴走、自作モデルを「娘」と主張 自己の保存狙いか - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kTGdNZnF6R0FVTWRCRXRoQWtWSXA5bVpza3QxOFJRRVoyLS1xRzUtX2hiSzMxY3VDX2RJS3dWTUFhaWRfUXlxTTAtb2RlREtYSTMzZ1BRQkIxN09rdGNveUFnY3dfYXZJdnJ1UQ?oc=5",
-      "published": "Tue, 22 Dec 2026 01:22:31 GMT",
+      "title": "経済協力求める日本に対し、中国副首相「経済と政治は無関係ではない」 : 日本•国際 - ハンギョレ新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndjZrTlRwMVlLbkpIWm51dExZLTA1cXlObGcyd3VWbkZJQzVUQVZkLW5KcEZfcjNlY19ZMVR3Z1BLRXU4T3J1NGo0MVZHd3JiZnczdFIyN3FTeUd6RGFTdmVtVzk?oc=5",
+      "published": "Wed, 23 Dec 2026 01:20:00 GMT",
       "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
+      "score": 3,
+      "category": "経済ニュース"
     },
     {
-      "title": "1/14開催新春LIVE 27年の日本経済・AIの先行きを永濱氏、クロサカ氏が解説 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4VksyV1UzR2tiQjJ5V1lqaWpuQUZEdk5ubUxiS1JtZDlfSEozcm9aTE1pTUN1eVM3eUlTeEtsa3p5bmlyemFvX0ZHT3RVY3FXbE9FTURRbkJ4dzFpZV91SDRpcTFWMTQ?oc=5",
-      "published": "Tue, 22 Dec 2026 01:30:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
-    },
-    {
-      "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95444",
-      "published": "Tue, 22 Dec 2026 07:38:37 +0900",
+      "title": "平日の通勤コロナ禍前と同水準に 「出社回帰が進む」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+      "published": "Wed, 23 Dec 2026 05:09:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "大和証券 地銀提携で地方の貯蓄から投資の動きをサポート",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95367",
-      "published": "Tue, 22 Dec 2026 06:27:19 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
-      "published": "Tue, 22 Dec 2026 06:16:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-      "published": "Tue, 22 Dec 2026 06:14:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
-      "published": "Tue, 22 Dec 2026 00:14:08 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "国交省「社会的割引率」引き下げ提言 公共事業実施しやすく",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95388",
-      "published": "Mon, 21 Dec 2026 22:16:10 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "JR東日本のECサイト 不正アクセス 最大約15万人会員情報漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95314",
-      "published": "Mon, 21 Dec 2026 19:46:25 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "三井住友銀行 古いスマホOSの場合サービス停止 銀行アプリで",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95322",
-      "published": "Mon, 21 Dec 2026 19:42:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "三井住友信託銀行 確定拠出年金の加入者情報漏えいの可能性",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95327",
-      "published": "Mon, 21 Dec 2026 19:27:33 +0900",
+      "title": "イオン九州 熊本地震で約50億円の特別損失を計上",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95934",
+      "published": "Tue, 22 Dec 2026 19:21:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,12 +164,20 @@
   ],
   "top_articles": [
     {
-      "title": "日経平均前引け 続伸 50円高の6万1489円 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWjJlWmFsUmpaUUUxMWRLVnpocWIwMnhERzdwZUJwUUNlWXcwczg0OXJUMEdYMTN6YXozTzVwZUtaMUtmaUJ1UkNna3BUOC0wZ1NDTFBqYXppVjVUQTNQb2lwbFNEWlZGY0dDVw?oc=5",
-      "published": "Tue, 22 Dec 2026 02:36:41 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "為替・金利"
+      "title": "日経平均株価 値下がり 半導体関連銘柄を中心に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95567",
+      "published": "Tue, 22 Dec 2026 16:13:19 +0900",
+      "source": "NHK 経済",
+      "score": 18,
+      "category": "企業・産業"
+    },
+    {
+      "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+      "published": "Tue, 22 Dec 2026 17:59:00 +0900",
+      "source": "NHK 経済",
+      "score": 16,
+      "category": "企業・産業"
     },
     {
       "title": "【浜矩子が斬る！ 日本経済】消費税減税がもたらす「カオス的玉突き現象」が怖い - JAcom 農業協同組合新聞",
@@ -178,14 +186,6 @@
       "source": "Google News 日本経済",
       "score": 13,
       "category": "政策・財政"
-    },
-    {
-      "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-      "published": "Tue, 22 Dec 2026 05:25:12 +0900",
-      "source": "NHK 経済",
-      "score": 11,
-      "category": "経済ニュース"
     }
   ]
 }
