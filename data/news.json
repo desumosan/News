@@ -1,66 +1,50 @@
 {
-  "updated_at": "2026-12-25T02:17:12.148386+00:00",
+  "updated_at": "2026-12-26T02:07:12.266565+00:00",
   "articles": [
     {
-      "title": "日本経済指標【東京消費者物価指数】 - みんかぶ FX/為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0QTFra0RuR2JwdEVxY1lweDVQVWxGNWhld2JmdlBuU1BIazN3Y2gtcmpFVUNVVHZrZGtPdFFMZFFNVldiZlVfVA?oc=5",
-      "published": "Thu, 24 Dec 2026 23:31:08 GMT",
-      "source": "Google News 日本経済",
-      "score": 25,
-      "category": "為替・金利"
-    },
-    {
-      "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-      "published": "Fri, 25 Dec 2026 08:54:24 +0900",
+      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
+      "published": "Fri, 25 Dec 2026 22:19:46 +0900",
       "source": "NHK 経済",
-      "score": 19,
+      "score": 16,
       "category": "物価・家計"
     },
     {
-      "title": "東京23区の消費者物価、12月3.1%上昇 25年6月以来の3%台 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50TDhRd0VVSEMtNGQ2WjhXWUQ4R0RNMEVHZDhJR3lQSmxFZTBjci1kN1BLUU1LLXpaYnFmSGdDd2RMWnZsRV9mMGFjLXdkdENaUHZUOS1DQmVsdlNxY0V5MUp6NlpKcC1uZGY3Yg?oc=5",
-      "published": "Fri, 25 Dec 2026 00:40:29 GMT",
-      "source": "Google News 日本経済",
-      "score": 17,
-      "category": "物価・家計"
-    },
-    {
-      "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
-      "published": "Thu, 24 Dec 2026 19:12:18 +0900",
-      "source": "NHK 経済",
-      "score": 15,
-      "category": "政策・財政"
-    },
-    {
-      "title": "物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97175",
-      "published": "Thu, 24 Dec 2026 23:39:17 +0900",
-      "source": "NHK 経済",
-      "score": 10,
-      "category": "物価・家計"
-    },
-    {
-      "title": "半導体に39.4兆円、17分野の官民投資5年計画 政府支出は2割 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZNTdZTV95TmdBY2pkaHpFWVN1N0ZBQWxfbDQ5b3o0dGh0M0JxeW9EZmMwZXRyODhRZzQ4WkozLTUtMEJuU05HQzBWUFBmMElxZUwwVmI5bWh6ZGNMeUhnSFBxVlEwdDNfSjBWbw?oc=5",
-      "published": "Thu, 24 Dec 2026 09:07:06 GMT",
-      "source": "Google News 日本経済",
-      "score": 10,
-      "category": "企業・産業"
-    },
-    {
-      "title": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-      "published": "Fri, 25 Dec 2026 11:02:40 +0900",
+      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+      "published": "Sat, 26 Dec 2026 05:07:18 +0900",
       "source": "NHK 経済",
       "score": 8,
       "category": "政策・財政"
     },
     {
-      "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-      "published": "Fri, 25 Dec 2026 04:58:00 +0900",
+      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+      "published": "Sat, 26 Dec 2026 05:33:19 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "農水省 管理行き届かない農地の課税を強化へ 農地の集約化促す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97758",
+      "published": "Fri, 25 Dec 2026 19:42:23 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "1月使用分の電気料金 大手10社すべてで値下がり",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97648",
+      "published": "Fri, 25 Dec 2026 17:21:58 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "物価・家計"
+    },
+    {
+      "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
+      "published": "Fri, 25 Dec 2026 16:33:20 +0900",
       "source": "NHK 経済",
       "score": 8,
       "category": "政策・財政"
@@ -74,9 +58,9 @@
       "category": "景気・雇用"
     },
     {
-      "title": "AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97203",
-      "published": "Thu, 24 Dec 2026 22:33:25 +0900",
+      "title": "大手企業の冬ボーナス 平均104万9991円 2年連続で過去最高更新",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97705",
+      "published": "Fri, 25 Dec 2026 18:19:03 +0900",
       "source": "NHK 経済",
       "score": 6,
       "category": "企業・産業"
@@ -90,28 +74,12 @@
       "category": "経済ニュース"
     },
     {
-      "title": "アズジェント－急騰 政府システム、耐量子暗号に移行へ 情報漏洩リスク備え工程表策定＝日経(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZDVxUTNidzdqSWk5M2tiT1FtNnJxck1lSXMwdG1lQWJMWnFPRDB2SjBDbVZDYzhLcllYcS1yM3dEVHZVcFV6d0pGWjEzMkh1WVR2TlQ1c1lhWWg4b21KamZKRl9XZGRQV2U3aGtsRHo4X2N0WkV4ZXFwMk9GRXZmMGtkcVo2MkU?oc=5",
-      "published": "Fri, 25 Dec 2026 00:21:03 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
-      "category": "政策・財政"
-    },
-    {
       "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5",
-      "published": "Fri, 25 Dec 2026 00:28:41 GMT",
+      "published": "Fri, 25 Dec 2026 22:25:29 GMT",
       "source": "Google News 日本経済",
       "score": 5,
       "category": "経済ニュース"
-    },
-    {
-      "title": "日本企業幹部１６人を入国禁止 - 宇都宮経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQ1FBbVdJcW9VczRVN0dpT3g2UmVBdjBEaFhvTkkxLTJfQUpGX0lYa2ZxUE1sXzdnZDMzTi1EZzlvUTJfZ0VDeHhwSm1PdnpDU3dKaUF3UVk?oc=5",
-      "published": "Fri, 25 Dec 2026 01:08:39 GMT",
-      "source": "Google News 日本経済",
-      "score": 4,
-      "category": "企業・産業"
     },
     {
       "title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
@@ -122,41 +90,73 @@
       "category": "企業・産業"
     },
     {
-      "title": "11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97166",
-      "published": "Fri, 25 Dec 2026 08:38:47 +0900",
+      "title": "「台湾有事より『中国有事』を心配すべきだ」柯隆氏 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSaElVSGpvNFVzQmVIY2pQQXVLMmhEWkt3azlEZ0tBdENuaHJUWXpERGU1aVBjS1d6d0haVVZqeGZpRTFBZXdpRElla0F0WDNzWDdQcDduZFhyWHQ0N0VaTXgzN2lWb250T0tpVg?oc=5",
+      "published": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 3,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+      "published": "Sat, 26 Dec 2026 01:10:03 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "日産 トヨタとホンダから提携打診 ルノーの姿勢も焦点",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97245",
-      "published": "Fri, 25 Dec 2026 06:19:36 +0900",
+      "title": "イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97901",
+      "published": "Fri, 25 Dec 2026 23:42:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "生命保険業界で賃上げ方針相次ぐ 6％超の引き上げも",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97220",
-      "published": "Fri, 25 Dec 2026 05:19:49 +0900",
+      "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
+      "published": "Fri, 25 Dec 2026 23:12:29 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97232",
-      "published": "Fri, 25 Dec 2026 00:20:58 +0900",
+      "title": "「セカンドストリート」展開の会社 顧客のクレカ情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97819",
+      "published": "Fri, 25 Dec 2026 19:21:56 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97213",
-      "published": "Thu, 24 Dec 2026 22:54:31 +0900",
+      "title": "データセンター周辺住民が事業者提訴 全国初か 東京 昭島",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
+      "published": "Fri, 25 Dec 2026 19:12:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97442",
+      "published": "Fri, 25 Dec 2026 19:06:20 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "コメ値下がりの1年 年明けから1600円余下落",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97523",
+      "published": "Fri, 25 Dec 2026 18:45:37 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "円相場 小幅な値動き “クリスマス休暇”の海外投資家多く",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97765",
+      "published": "Fri, 25 Dec 2026 18:13:19 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -164,28 +164,28 @@
   ],
   "top_articles": [
     {
-      "title": "日本経済指標【東京消費者物価指数】 - みんかぶ FX/為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0QTFra0RuR2JwdEVxY1lweDVQVWxGNWhld2JmdlBuU1BIazN3Y2gtcmpFVUNVVHZrZGtPdFFMZFFNVldiZlVfVA?oc=5",
-      "published": "Thu, 24 Dec 2026 23:31:08 GMT",
-      "source": "Google News 日本経済",
-      "score": 25,
-      "category": "為替・金利"
-    },
-    {
-      "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-      "published": "Fri, 25 Dec 2026 08:54:24 +0900",
+      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
+      "published": "Fri, 25 Dec 2026 22:19:46 +0900",
       "source": "NHK 経済",
-      "score": 19,
+      "score": 16,
       "category": "物価・家計"
     },
     {
-      "title": "東京23区の消費者物価、12月3.1%上昇 25年6月以来の3%台 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50TDhRd0VVSEMtNGQ2WjhXWUQ4R0RNMEVHZDhJR3lQSmxFZTBjci1kN1BLUU1LLXpaYnFmSGdDd2RMWnZsRV9mMGFjLXdkdENaUHZUOS1DQmVsdlNxY0V5MUp6NlpKcC1uZGY3Yg?oc=5",
-      "published": "Fri, 25 Dec 2026 00:40:29 GMT",
-      "source": "Google News 日本経済",
-      "score": 17,
-      "category": "物価・家計"
+      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+      "published": "Sat, 26 Dec 2026 05:07:18 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+      "published": "Sat, 26 Dec 2026 05:33:19 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
     }
   ]
 }
