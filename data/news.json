@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:17:40.189628+00:00",
+  "updated_at": "2026-12-28T01:58:51.637634+00:00",
   "articles": [
     {
       "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
@@ -7,6 +7,30 @@
       "published": "Fri, 25 Dec 2026 22:19:46 +0900",
       "source": "NHK 経済",
       "score": 16,
+      "category": "物価・家計"
+    },
+    {
+      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
+      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
+    },
+    {
+      "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
+      "published": "Sun, 27 Dec 2026 21:57:59 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "企業・産業"
+    },
+    {
+      "title": "2027年の世界経済見通し～インフレ収束、AIブーム継続で回復へ - 株式会社伊藤忠総研",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rV3I2b2JOb20yaTl4TmduYlFoYzlEWWlNcmt5a0Q0c2NjbjZsZXl4cVdXZ0VrWjZiRXRBRjFNaG9QQ181RmJmR0xqelA2SEhFMEVadUFhZVlRLVdaNHU0b1V3?oc=5",
+      "published": "Mon, 28 Dec 2026 01:52:54 GMT",
+      "source": "Google News 日本経済",
+      "score": 12,
       "category": "物価・家計"
     },
     {
@@ -34,52 +58,44 @@
       "category": "政策・財政"
     },
     {
-      "title": "1月使用分の電気料金 大手10社すべてで値下がり",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97648",
-      "published": "Fri, 25 Dec 2026 17:21:58 +0900",
-      "source": "NHK 経済",
+      "title": "日本経済指標【小売業販売額】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wSWVDNTZHVlFJclFybTU0cm9KbDZJWmFreHBTNzVPSDltMnNrUG9mSzl6M1ppeEJuS2V3WlY1LWRlQlZuYmVGYg?oc=5",
+      "published": "Sun, 27 Dec 2026 23:51:08 GMT",
+      "source": "Google News 日本経済",
       "score": 8,
-      "category": "物価・家計"
+      "category": "為替・金利"
     },
     {
-      "title": "外資の日本企業買収が過去最高8兆円 投資マネー、中国敬遠の受け皿 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUG5sSElkNlBMTHFZNVljdVFsaDRkSDAzdUVXTEQwZTI2YWoyU0ltVlZGcXY3R0twUFg0bHVhYlJ3SG5uVUlocnR1SWxaaTRMRzE2VXhRb3ZiV2U1TnZDS2J1X3RTa0lpYV9Kdw?oc=5",
-      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 7,
-      "category": "企業・産業"
-    },
-    {
-      "title": "2027年の日本経済見通し 当面は下振れありつつも、景気拡大は継続 野村證券・森田京平 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZHd4TlJCaFNJbXQyOG1ISC16REFqTHE1NjVlT1lZSmxiNHB1WDZWWGttVTRBTUdjZzY5R2dtVnlpUkdRV2tNa19ycU81WHdkRmc5a0lkSHpUN1h0anlF?oc=5",
-      "published": "Thu, 24 Dec 2026 08:30:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 7,
-      "category": "景気・雇用"
-    },
-    {
-      "title": "大手企業の冬ボーナス 平均104万9991円 2年連続で過去最高更新",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97705",
-      "published": "Fri, 25 Dec 2026 18:19:03 +0900",
-      "source": "NHK 経済",
-      "score": 6,
-      "category": "企業・産業"
-    },
-    {
-      "title": "半導体は63種類もある！工場労働は汗だく！ 駆け出し記者の取材記 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzREJTRGd0a3piUGVJYzN1VGw5MnY1WFIzcllTaE52YUs5N2x2S2JiUFplTEdDNlg5MEc0Skw3SkZ6LVZqRFlCcHhZcFpFU3dCaGM3T3pETnFPRjRfNzg1d1h4Z0VldGYtbVJFaQ?oc=5",
-      "published": "Sat, 26 Dec 2026 20:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 5,
-      "category": "企業・産業"
-    },
-    {
-      "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZEx5Uk41SWlwNnVvQWVqU1V1MEk4em9EQ3p0aG1VV0V2X2F3QVhkZ3phWVhMZVMyVncyZzIzQ0dkSWVkZWJjcndJbVdtTnZubGplM0Z2TndIa1YtMzhBUWlQc1FtUzROX1NYdA?oc=5",
-      "published": "Sat, 26 Dec 2026 17:00:00 GMT",
+      "title": "ＮＩＴＴＯＫＵ－急騰 フィジカルAI相場再来 ちらつくテスラの影＝日経(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMXhPOHhObDMtZnlqYU14ODJNeG9QZjUxVmxrSW80ZGRPLWxBRHYyZHlCR0tyZ2VrMW91cDR6a1RKZDVxTWlUekhiZE5COEFWbXhXQ1hVNnFVdHRYa1pCbmpsQ2tOX1VnMDQ2SDB3OFlIdldKTWQ2UENlZTVUb0s1ckVwdE5XN1k?oc=5",
+      "published": "Mon, 28 Dec 2026 01:45:02 GMT",
       "source": "Google News 日本経済",
       "score": 4,
       "category": "企業・産業"
+    },
+    {
+      "title": "11月の鉱工業生産指数 前月を0.2％上回る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98712",
+      "published": "Mon, 28 Dec 2026 09:02:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+      "published": "Mon, 28 Dec 2026 06:53:35 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
+      "published": "Mon, 28 Dec 2026 05:16:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
     },
     {
       "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
@@ -144,22 +160,6 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
-    },
-    {
-      "title": "円相場 小幅な値動き “クリスマス休暇”の海外投資家多く",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97765",
-      "published": "Fri, 25 Dec 2026 18:13:19 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "＜正論＞日本経済、レジリエンスの条件 エコノミスト・吉崎達彦 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByTXFNWGZ2QWJUWmNNNnh5dEYyU3VUTGwwWUYyYmZWWmpWSXI3eVJmdzJJLXZ0RHJ2QThTaHNnWm5yUFoyY0lFcC1JVjNxV0xtaEFLaDl0Z0o0VGZrOFQ1alNyWjZiQlNDWlJIanhKRU9qYVNjcWc?oc=5",
-      "published": "Thu, 24 Dec 2026 23:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": -5,
-      "category": "経済ニュース"
     }
   ],
   "top_articles": [
@@ -172,20 +172,20 @@
       "category": "物価・家計"
     },
     {
-      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-      "published": "Sat, 26 Dec 2026 05:07:18 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
+      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
     },
     {
-      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
-      "published": "Sat, 26 Dec 2026 05:33:19 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
+      "published": "Sun, 27 Dec 2026 21:57:59 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "企業・産業"
     }
   ]
 }
