@@ -1,77 +1,141 @@
 {
-  "updated_at": "2026-12-28T01:58:51.637634+00:00",
+  "updated_at": "2026-12-29T04:09:37.711873+00:00",
   "articles": [
     {
-      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
-      "published": "Fri, 25 Dec 2026 22:19:46 +0900",
+      "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+      "published": "Mon, 28 Dec 2026 11:10:00 +0900",
       "source": "NHK 経済",
-      "score": 16,
-      "category": "物価・家計"
+      "score": 29,
+      "category": "金融政策"
     },
     {
-      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
-      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 16,
-      "category": "為替・金利"
+      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+      "published": "Tue, 29 Dec 2026 11:24:00 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "政策・財政"
     },
     {
-      "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
-      "published": "Sun, 27 Dec 2026 21:57:59 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
+      "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
+      "published": "Mon, 28 Dec 2026 19:43:24 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "政策・財政"
+    },
+    {
+      "title": "株価 値下がり 半導体関連の銘柄に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98840",
+      "published": "Mon, 28 Dec 2026 16:28:09 +0900",
+      "source": "NHK 経済",
+      "score": 12,
       "category": "企業・産業"
     },
     {
-      "title": "2027年の世界経済見通し～インフレ収束、AIブーム継続で回復へ - 株式会社伊藤忠総研",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rV3I2b2JOb20yaTl4TmduYlFoYzlEWWlNcmt5a0Q0c2NjbjZsZXl4cVdXZ0VrWjZiRXRBRjFNaG9QQ181RmJmR0xqelA2SEhFMEVadUFhZVlRLVdaNHU0b1V3?oc=5",
-      "published": "Mon, 28 Dec 2026 01:52:54 GMT",
+      "title": "日経平均株価、143円03銭安で始まる - 寄り付き解説 きょうのトピック - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05dmE4WnB0d09VQ2JYdlRDUC1salVBZHU3NVMwTGprRnhZa1ZuQ01NWHQ2aFBjWnVzdDJVeUhJU2thMUFEbHJnRDAwbGFHaUppa0dEOQ?oc=5",
+      "published": "Mon, 28 Dec 2026 00:00:00 GMT",
       "source": "Google News 日本経済",
-      "score": 12,
-      "category": "物価・家計"
+      "score": 11,
+      "category": "経済ニュース"
     },
     {
-      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-      "published": "Sat, 26 Dec 2026 05:07:18 +0900",
+      "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+      "published": "Mon, 28 Dec 2026 18:10:44 +0900",
       "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
+      "score": 10,
+      "category": "為替・金利"
     },
     {
-      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
-      "published": "Sat, 26 Dec 2026 05:33:19 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
-    },
-    {
-      "title": "農水省 管理行き届かない農地の課税を強化へ 農地の集約化促す",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97758",
-      "published": "Fri, 25 Dec 2026 19:42:23 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "政策・財政"
-    },
-    {
-      "title": "日本経済指標【小売業販売額】 - みんかぶ FX/為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wSWVDNTZHVlFJclFybTU0cm9KbDZJWmFreHBTNzVPSDltMnNrUG9mSzl6M1ppeEJuS2V3WlY1LWRlQlZuYmVGYg?oc=5",
+      "title": "日本経済指標【鉱工業生産（速報値）】 - みんかぶ FX/為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aTGx5MkVqRU9pZnd0MDY0emdmOUt5S3NfYU51eDE4bWoxdS1DanNZX05uRlRsOXRwNXJRZGx2amJ6cm94SE9kMg?oc=5",
       "published": "Sun, 27 Dec 2026 23:51:08 GMT",
       "source": "Google News 日本経済",
       "score": 8,
       "category": "為替・金利"
     },
     {
-      "title": "ＮＩＴＴＯＫＵ－急騰 フィジカルAI相場再来 ちらつくテスラの影＝日経(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMXhPOHhObDMtZnlqYU14ODJNeG9QZjUxVmxrSW80ZGRPLWxBRHYyZHlCR0tyZ2VrMW91cDR6a1RKZDVxTWlUekhiZE5COEFWbXhXQ1hVNnFVdHRYa1pCbmpsQ2tOX1VnMDQ2SDB3OFlIdldKTWQ2UENlZTVUb0s1ckVwdE5XN1k?oc=5",
-      "published": "Mon, 28 Dec 2026 01:45:02 GMT",
+      "title": "株価 値上がり キューバ攻撃の影響は限定的との見方",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99210",
+      "published": "Tue, 29 Dec 2026 12:12:14 +0900",
+      "source": "NHK 経済",
+      "score": 7,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "2027年の日本経済見通し 当面は下振れありつつも、景気拡大は継続 野村證券・森田京平 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZHd4TlJCaFNJbXQyOG1ISC16REFqTHE1NjVlT1lZSmxiNHB1WDZWWGttVTRBTUdjZzY5R2dtVnlpUkdRV2tNa19ycU81WHdkRmc5a0lkSHpUN1h0anlF?oc=5",
+      "published": "Thu, 24 Dec 2026 08:30:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 7,
+      "category": "景気・雇用"
+    },
+    {
+      "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWlZCbUg0LUMtZlFNT0pZbjQzTkVMS2hiZEJEaFZteks3RXdOMmZvRzVRem5vMGZGaWxqWFI4cm95ZmxnYldXWXhZRGdVMW0yZUZnamlzMjJpN2lYc05XWDhELWw4dUhiVmVseQ?oc=5",
+      "published": "Tue, 29 Dec 2026 03:30:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1UmdUSF9RYTBZSjY5UVMzMVVJZzJwX3hoRGstZWE1QVNTRURJWnR3Wjc2Qm1KRDhmWnN2Ui0zMllCUkVObThYd01XZ3ptN3hGVzJfcjhqRzlZeWVuMmV1NUVlZWc1U3RmdG1LaA?oc=5",
+      "published": "Mon, 28 Dec 2026 17:00:00 GMT",
       "source": "Google News 日本経済",
       "score": 4,
       "category": "企業・産業"
+    },
+    {
+      "title": "キューバ攻撃で“有事のドル買い”円相場 1ドル＝162円台後半",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+      "published": "Tue, 29 Dec 2026 12:26:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
+      "published": "Tue, 29 Dec 2026 05:13:40 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98990",
+      "published": "Mon, 28 Dec 2026 17:39:43 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "円相場162円台後半 キューバ攻撃で“有事のドル買い”進む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98910",
+      "published": "Mon, 28 Dec 2026 18:11:23 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "三井住友FG インドの大手銀行を買収の方針 1兆円規模",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98845",
+      "published": "Mon, 28 Dec 2026 12:36:08 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "【きょうのおはBiz 12月28日(月)】株式市場 来年の展望",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98745",
+      "published": "Mon, 28 Dec 2026 12:01:05 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
     },
     {
       "title": "11月の鉱工業生産指数 前月を0.2％上回る",
@@ -84,7 +148,7 @@
     {
       "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
       "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
-      "published": "Mon, 28 Dec 2026 06:53:35 +0900",
+      "published": "Mon, 28 Dec 2026 06:53:00 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -96,96 +160,32 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
-    },
-    {
-      "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
-      "published": "Sat, 26 Dec 2026 20:41:45 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-      "published": "Sat, 26 Dec 2026 01:10:03 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97901",
-      "published": "Fri, 25 Dec 2026 23:42:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
-      "published": "Fri, 25 Dec 2026 23:12:29 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "「セカンドストリート」展開の会社 顧客のクレカ情報漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97819",
-      "published": "Fri, 25 Dec 2026 19:21:56 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "データセンター周辺住民が事業者提訴 全国初か 東京 昭島",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
-      "published": "Fri, 25 Dec 2026 19:12:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97442",
-      "published": "Fri, 25 Dec 2026 19:06:20 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "コメ値下がりの1年 年明けから1600円余下落",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97523",
-      "published": "Fri, 25 Dec 2026 18:45:37 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
     }
   ],
   "top_articles": [
     {
-      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
-      "published": "Fri, 25 Dec 2026 22:19:46 +0900",
+      "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+      "published": "Mon, 28 Dec 2026 11:10:00 +0900",
       "source": "NHK 経済",
-      "score": 16,
-      "category": "物価・家計"
+      "score": 29,
+      "category": "金融政策"
     },
     {
-      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
-      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 16,
-      "category": "為替・金利"
+      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+      "published": "Tue, 29 Dec 2026 11:24:00 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "政策・財政"
     },
     {
-      "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
-      "published": "Sun, 27 Dec 2026 21:57:59 GMT",
-      "source": "Google News 日本経済",
-      "score": 14,
-      "category": "企業・産業"
+      "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
+      "published": "Mon, 28 Dec 2026 19:43:24 +0900",
+      "source": "NHK 経済",
+      "score": 15,
+      "category": "政策・財政"
     }
   ]
 }
