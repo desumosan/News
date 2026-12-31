@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T02:32:31.578103+00:00",
+  "updated_at": "2026-12-31T02:20:11.117169+00:00",
   "articles": [
+    {
+      "title": "物価高と連動、円安はなぜ続く？ 日米金利差より心配される日本経済の現状 #生活危機（Yahoo!ニュース オリジナル 特集） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWVmxWZWRwYS1kdU1ocDZSQm9zNzZLU1ROQ0dGal80QURVNFRKQ3ZTQjdPYmtNaXFiX2o1WDBwX1NXbGZjZmRJajNLcjVQQU9XbG1uVlNTcE1VWjBXNEd4dWZQZ1MwNE5xTkszR0gxLS14WkU5bVNMcVdRclIzSzg?oc=5",
+      "published": "Tue, 29 Dec 2026 07:01:03 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
+    },
     {
       "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
       "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
@@ -10,20 +18,52 @@
       "category": "政策・財政"
     },
     {
-      "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
-      "published": "Mon, 28 Dec 2026 19:43:24 +0900",
-      "source": "NHK 経済",
-      "score": 15,
+      "title": "自民党を救った高市政権は日本経済を救えるのか、10兆円規模の財源なき減税・給付が問う「責任ある積極財政」の持続可能性 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jODVzeHB3aVlzWDVtX2wyUjMzaWRPckFNdVlDRWlrNTJGMlZpUlQwT2FsUk4waEEyRktGRGdKUTVVa2NhWU05UGJDS00?oc=5",
+      "published": "Wed, 30 Dec 2026 19:25:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 13,
       "category": "政策・財政"
     },
     {
-      "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
-      "published": "Mon, 28 Dec 2026 18:10:44 +0900",
+      "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+      "published": "Thu, 31 Dec 2026 08:06:28 +0900",
       "source": "NHK 経済",
-      "score": 10,
-      "category": "為替・金利"
+      "score": 11,
+      "category": "金融政策"
+    },
+    {
+      "title": "日経平均株価、終値304円65銭高の6万1060円46銭 - TOKYO CLOSING BELL 大引け解説 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00SHlmbWM3OUwySzY2bm5oN2xBUWZzYzhOcWl3X1FDRmotdTlJREhHWnhEMnhzaFBnTHYtRmpvY1I2clZsLVhCU05wOUN2NTlMSEZxMg?oc=5",
+      "published": "Wed, 30 Dec 2026 06:18:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 11,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56OE5yQUdQdE9KZ2VudWtWV2pSR1pKUFBCUHBfdHJEYnd6aUtCUlJiT05WRkZkdW1XMEk2N29JM25zeTFGNWwzWHJYdGd0dEw2QTc5NW41V20zaHgxVXZ2eHFhMGRoMXVRc3lTXw?oc=5",
+      "published": "Tue, 29 Dec 2026 17:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 8,
+      "category": "企業・産業"
+    },
+    {
+      "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99487",
+      "published": "Wed, 30 Dec 2026 19:12:00 +0900",
+      "source": "NHK 経済",
+      "score": 7,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+      "published": "Wed, 30 Dec 2026 16:22:14 +0900",
+      "source": "NHK 経済",
+      "score": 7,
+      "category": "経済ニュース"
     },
     {
       "title": "株価 値上がり キューバ情勢の影響は限定的との見方から",
@@ -34,6 +74,14 @@
       "category": "経済ニュース"
     },
     {
+      "title": "2027年の日本経済見通し 当面は下振れありつつも、景気拡大は継続 野村證券・森田京平 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZHd4TlJCaFNJbXQyOG1ISC16REFqTHE1NjVlT1lZSmxiNHB1WDZWWGttVTRBTUdjZzY5R2dtVnlpUkdRV2tNa19ycU81WHdkRmc5a0lkSHpUN1h0anlF?oc=5",
+      "published": "Thu, 24 Dec 2026 08:30:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 7,
+      "category": "景気・雇用"
+    },
+    {
       "title": "情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは",
       "link": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
       "published": "Tue, 29 Dec 2026 18:18:00 +0900",
@@ -42,11 +90,35 @@
       "category": "企業・産業"
     },
     {
+      "title": "日経平均続伸、1週間ぶり6万1000円台回復 年間上げ幅は過去最大【日経CNBC/きょうのポイント、明日のヒント】 - テレ東BIZ",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SGRuaF9wcTgwZjhvSl9PV1pWTXhQbkJxcFR4eEstbzZwcEstWnlNUHBiM2dhS1hOR3BSTTRWQnpWdnVaSkdMSGxnVTdGdkVIWGFMSWdDTDdnS0Q2RjEzNkk3b0x0d28?oc=5",
+      "published": "Wed, 30 Dec 2026 09:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 6,
+      "category": "経済ニュース"
+    },
+    {
       "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
       "link": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
       "published": "Tue, 29 Dec 2026 21:10:39 +0900",
       "source": "NHK 経済",
       "score": 5,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
+      "published": "Wed, 30 Dec 2026 20:24:00 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99523",
+      "published": "Wed, 30 Dec 2026 18:08:01 +0900",
+      "source": "NHK 経済",
+      "score": 2,
       "category": "経済ニュース"
     },
     {
@@ -88,41 +160,17 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
-    },
-    {
-      "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
-      "published": "Tue, 29 Dec 2026 05:13:40 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98990",
-      "published": "Mon, 28 Dec 2026 17:39:43 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "円相場162円台後半 キューバ攻撃で“有事のドル買い”進む",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98910",
-      "published": "Mon, 28 Dec 2026 18:11:23 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "三井住友FG インドの大手銀行を買収の方針 1兆円規模",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98845",
-      "published": "Mon, 28 Dec 2026 12:36:08 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
     }
   ],
   "top_articles": [
+    {
+      "title": "物価高と連動、円安はなぜ続く？ 日米金利差より心配される日本経済の現状 #生活危機（Yahoo!ニュース オリジナル 特集） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWVmxWZWRwYS1kdU1ocDZSQm9zNzZLU1ROQ0dGal80QURVNFRKQ3ZTQjdPYmtNaXFiX2o1WDBwX1NXbGZjZmRJajNLcjVQQU9XbG1uVlNTcE1VWjBXNEd4dWZQZ1MwNE5xTkszR0gxLS14WkU5bVNMcVdRclIzSzg?oc=5",
+      "published": "Tue, 29 Dec 2026 07:01:03 GMT",
+      "source": "Google News 日本経済",
+      "score": 16,
+      "category": "為替・金利"
+    },
     {
       "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
       "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
@@ -132,20 +180,12 @@
       "category": "政策・財政"
     },
     {
-      "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
-      "published": "Mon, 28 Dec 2026 19:43:24 +0900",
-      "source": "NHK 経済",
-      "score": 15,
+      "title": "自民党を救った高市政権は日本経済を救えるのか、10兆円規模の財源なき減税・給付が問う「責任ある積極財政」の持続可能性 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jODVzeHB3aVlzWDVtX2wyUjMzaWRPckFNdVlDRWlrNTJGMlZpUlQwT2FsUk4waEEyRktGRGdKUTVVa2NhWU05UGJDS00?oc=5",
+      "published": "Wed, 30 Dec 2026 19:25:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 13,
       "category": "政策・財政"
-    },
-    {
-      "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
-      "published": "Mon, 28 Dec 2026 18:10:44 +0900",
-      "source": "NHK 経済",
-      "score": 10,
-      "category": "為替・金利"
     }
   ]
 }
